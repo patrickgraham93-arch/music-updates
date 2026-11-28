@@ -11,26 +11,6 @@
       "album_type": "single"
     },
     {
-      "name": "Vault 6",
-      "artists": "6LACK",
-      "release_date": "2026-11-27",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732bbec9e124c5db08efbc0550",
-      "spotify_url": "https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo",
-      "apple_music_url": "https://music.apple.com/us/search?term=Vault%206%206LACK",
-      "total_tracks": 5,
-      "album_type": "single"
-    },
-    {
-      "name": "Double Cs",
-      "artists": "Desiigner",
-      "release_date": "2026-11-27",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c7c5bde4f6af06f4c1947570",
-      "spotify_url": "https://open.spotify.com/album/0veOeaUTFWE5rfLGEMxiX8",
-      "apple_music_url": "https://music.apple.com/us/search?term=Double%20Cs%20Desiigner",
-      "total_tracks": 6,
-      "album_type": "single"
-    },
-    {
       "name": "Subliminals",
       "artists": "Pz', Don Toliver",
       "release_date": "2026-11-27",
@@ -41,6 +21,16 @@
       "album_type": "single"
     },
     {
+      "name": "Vault 6",
+      "artists": "6LACK",
+      "release_date": "2026-11-27",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732bbec9e124c5db08efbc0550",
+      "spotify_url": "https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo",
+      "apple_music_url": "https://music.apple.com/us/search?term=Vault%206%206LACK",
+      "total_tracks": 5,
+      "album_type": "single"
+    },
+    {
       "name": "Adlibs",
       "artists": "FattMack, Trippie Redd",
       "release_date": "2026-11-27",
@@ -48,6 +38,16 @@
       "spotify_url": "https://open.spotify.com/album/1smG7w5lvM2hlNBEfjo5yc",
       "apple_music_url": "https://music.apple.com/us/album/adlibs-single/6837409214?uo=4",
       "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Double Cs",
+      "artists": "Desiigner",
+      "release_date": "2026-11-27",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c7c5bde4f6af06f4c1947570",
+      "spotify_url": "https://open.spotify.com/album/0veOeaUTFWE5rfLGEMxiX8",
+      "apple_music_url": "https://music.apple.com/us/search?term=Double%20Cs%20Desiigner",
+      "total_tracks": 6,
       "album_type": "single"
     },
     {
@@ -276,7 +276,7 @@
       "release_date": "2026-11-12",
       "image": "https://i.scdn.co/image/ab67616d0000b27376909e7e535ca670ea0c53ab",
       "spotify_url": "https://open.spotify.com/album/3J1YFYlZ2LZkTTxgzW44n6",
-      "apple_music_url": "https://music.apple.com/us/album/never-said-goodbye-single/6833110413?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Never%20Said%20Goodbye%20josh%20conway",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -366,7 +366,7 @@
       "release_date": "2026-11-09",
       "image": "https://i.scdn.co/image/ab67616d0000b273729571043c62d29261ad4021",
       "spotify_url": "https://open.spotify.com/album/1q73FMDsJHKNUYfacnKmPP",
-      "apple_music_url": "https://music.apple.com/us/album/creep-single/6832649102?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Creep%20Kyle%20Richh",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -386,7 +386,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273c965434565e419d6d8f7ef3a",
       "spotify_url": "https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP",
-      "apple_music_url": "https://music.apple.com/us/album/fresh/6836040643?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=FRESH%20Lil%20Baby",
       "total_tracks": 17,
       "album_type": "album"
     },
@@ -406,7 +406,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273cd8cf79f94a1c12a26c64ac6",
       "spotify_url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd",
-      "apple_music_url": "https://music.apple.com/us/search?term=Ya%20Hit%20Future",
+      "apple_music_url": "https://music.apple.com/us/album/ya-hit-feat-drake-travis-scott-loe-shimmy-single/6831872688?uo=4",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -416,7 +416,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b2736794e0141586f5d2be573d1b",
       "spotify_url": "https://open.spotify.com/album/37s3KcWi2HUuBOsfhRBXh4",
-      "apple_music_url": "https://music.apple.com/us/album/sweet-action-ii/6830926750?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Sweet%20Action%20II%20Jack%20Harlow",
       "total_tracks": 7,
       "album_type": "single"
     },
@@ -466,7 +466,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273d2d0289986be05110179ccc2",
       "spotify_url": "https://open.spotify.com/album/2lMtd3JFKranwOBgwHVGcv",
-      "apple_music_url": "https://music.apple.com/us/album/grain-of-salt-feat-bizzy-crook-single/6825104503?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Grain%20of%20Salt%20EZMNY",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -486,7 +486,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273fe7d4a2330cde741ffcfe3f9",
       "spotify_url": "https://open.spotify.com/album/58X6r78Vbiy8zUzGZ1nCUN",
-      "apple_music_url": "https://music.apple.com/us/album/you-make-me-feat-the-fire-choir-single/6830348862?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=You%20Make%20Me%20Fivio%20Foreign",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -526,7 +526,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b27363328b198af68a5f7c70c636",
       "spotify_url": "https://open.spotify.com/album/1lSUMVNkDnEOALgQLgLF54",
-      "apple_music_url": "https://music.apple.com/us/album/t-h-e-the-hamilton-experience/6808744695?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=T.H.E.%20%28The%20Hamilton%20Experience%29%20Charles%20Hamilton",
       "total_tracks": 11,
       "album_type": "album"
     },
@@ -631,22 +631,22 @@
       "album_type": "single"
     },
     {
-      "name": "BELIEVE (feat. Babyface Ray, Lil Yachty)",
-      "artists": "BigXthaPlug, Babyface Ray, Lil Yachty",
-      "release_date": "2026-10-29",
-      "image": "https://i.scdn.co/image/ab67616d0000b27369869cbaabf0ea0d9dde8ce1",
-      "spotify_url": "https://open.spotify.com/album/6GGfzHwqg3bgQfKQgSM0ul",
-      "apple_music_url": "https://music.apple.com/us/search?term=BELIEVE%20BigXthaPlug",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "FAF (feat. GloRilla)",
       "artists": "BigXthaPlug, GloRilla",
       "release_date": "2026-10-29",
       "image": "https://i.scdn.co/image/ab67616d0000b273690779804eb9a8c9d388aac0",
       "spotify_url": "https://open.spotify.com/album/7rrCbzMNe6S5FObDeWCfEs",
       "apple_music_url": "https://music.apple.com/us/search?term=FAF%20BigXthaPlug",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "BELIEVE (feat. Babyface Ray, Lil Yachty)",
+      "artists": "BigXthaPlug, Babyface Ray, Lil Yachty",
+      "release_date": "2026-10-29",
+      "image": "https://i.scdn.co/image/ab67616d0000b27369869cbaabf0ea0d9dde8ce1",
+      "spotify_url": "https://open.spotify.com/album/6GGfzHwqg3bgQfKQgSM0ul",
+      "apple_music_url": "https://music.apple.com/us/search?term=BELIEVE%20BigXthaPlug",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -706,7 +706,7 @@
       "release_date": "2026-10-23",
       "image": "https://i.scdn.co/image/ab67616d0000b273e9c1b191c7e4b2f85e6431e8",
       "spotify_url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq",
-      "apple_music_url": "https://music.apple.com/us/album/heavy-is-the-crown/6812869309?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Heavy%20Is%20The%20Crown%20Anderson%20.Paak",
       "total_tracks": 11,
       "album_type": "album"
     },
@@ -746,7 +746,7 @@
       "release_date": "2026-10-19",
       "image": "https://i.scdn.co/image/ab67616d0000b273791a7f8197955776ae8c6e7f",
       "spotify_url": "https://open.spotify.com/album/7cbYNkG0QibGE476eVjOUe",
-      "apple_music_url": "https://music.apple.com/us/album/let-me-cook-single/6825524135?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Let%20Me%20Cook%20Diplo",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -1036,7 +1036,7 @@
       "release_date": "2026-10-02",
       "image": "https://i.scdn.co/image/ab67616d0000b2739123c8e39e04e529d2013df9",
       "spotify_url": "https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT",
-      "apple_music_url": "https://music.apple.com/us/album/qr%C3%B6melife/6817200688?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=QR%C3%96MELIFE%20Quavo",
       "total_tracks": 14,
       "album_type": "album"
     },
@@ -1138,7 +1138,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b2734390fa1c239036381c49cf38",
       "spotify_url": "https://open.spotify.com/album/6WSkoIUYQBDDzcJiasf2Mk",
-      "apple_music_url": "https://music.apple.com/us/album/when-your-lonely-heart-breaks-single/6810386702?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=When%20Your%20Lonely%20Heart%20Breaks%20Kurt%20Vile",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -1155,6 +1155,158 @@
   ],
   "news": [
     {
+      "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
+      "link": "https://loudwire.com/suicide-silence-chris-garza-exits-band-mid-tour-statement/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-11-28 21:58",
+      "summary": "PHOTO CREDIT: Chris Michael Media, YouTube: Garza Podcast"
+    },
+    {
+      "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid\u00a0Wilson",
+      "link": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 20:26",
+      "summary": "The former couple, who share a young son, called off their engagement earlier this year."
+    },
+    {
+      "title": "Here\u2019s Where to Watch WWE Survivor Series: WarGames 2026 Live Online\u00a0Free",
+      "link": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 20:00",
+      "summary": "Don't miss The Bloodline vs. The 946, as well as Dwayne \"The Rock\" Johnson's 30th anniversary of his WWE debut."
+    },
+    {
+      "title": "Ye Releases New Song \u2018Out of My Mind\u2019: Stream It\u00a0Here",
+      "link": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 18:28",
+      "summary": "The track marks the superstar rapper\u2019s second solo release since his March 2026 album, Bully."
+    },
+    {
+      "title": "Devo Bring \u2018Whip It\u2019 to Thanksgiving Day Parade",
+      "link": "https://www.rollingstone.com/music/music-news/devo-whip-it-thanksgiving-day-parade-1235664212/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-28 17:44",
+      "summary": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade"
+    },
+    {
+      "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free",
+      "link": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-28 17:29",
+      "summary": "Tonight's hour-long special features the band performing songs from across their extensive catalogue, alongside tracks from new album, Carnaval De Luz"
+    },
+    {
+      "title": "Janelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn\u2019t Host \u201cFree Palestine Tour\u201d",
+      "link": "https://consequence.net/2026/11/letter-supporting-macklemore/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-28 17:28",
+      "summary": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more.\nJanelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter t..."
+    },
+    {
+      "title": "RAYE Sets the Mood at 2026 Macy\u2019s Thanksgiving Day Parade With \u2018Joy\u2019",
+      "link": "https://www.billboard.com/music/music-news/raye-2026-macys-thanksgiving-day-parade-joy-1236390509/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 17:08",
+      "summary": "The British singer-songwriter performed alongside her sisters, Amma and Absolutely, in New York City on Nov. 28."
+    },
+    {
+      "title": "Queen Latifah Performs \u2018U.N.I.T.Y.\u2019 at Thanksgiving Day Parade",
+      "link": "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-28 16:20",
+      "summary": "Fresh off Rock Hall induction, rap legend delivers her 1993 single from the Peacock float at postponed parade"
+    },
+    {
+      "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train\u00a0Awards",
+      "link": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 16:01",
+      "summary": "During its celebration of \"love, peace and soul,\" BET also revealed establishment of the Chaka Khan Humanitarian Award."
+    },
+    {
+      "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+      "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-28 15:37",
+      "summary": "The R&#38;B singer goes face-to-face with an evil Sony Music executive in the outlandish web game.\nGinuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game\nTravis Bland"
+    },
+    {
+      "title": "Raye Opens Macy\u2019s Thanksgiving Day Parade With \u2018Joy\u2019",
+      "link": "https://www.rollingstone.com/music/music-news/raye-macys-thanksgiving-day-parade-amma-absolutely-1235664291/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-28 14:39",
+      "summary": "The South London singer was joined by her sisters Amma and Absolutely in a Central Park tunnel"
+    },
+    {
+      "title": "Morrissey writes to Queen Mary University to end \u201cgrotesque\u201d sepsis experiments on mice",
+      "link": "https://www.nme.com/news/music/morrissey-queen-mary-university-end-grotesque-sepsis-experiments-mice-3977196",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-28 11:41",
+      "summary": "\nThe singer has offered to meet with the university\u2019s president alongside PETA scientists during his upcoming UK tour\nThe post Morrissey writes to Queen Mary University to end &#8220;grotesque&#8221; ..."
+    },
+    {
+      "title": "Lost Daft Punk mix from 1997 discovered, restored and released: \u201cIt\u2019s nice to make people happy\u201d",
+      "link": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-28 10:38",
+      "summary": "\nThe hour-long vinyl mix was rescued from a damaged, mould-covered tape by a team of specialists in Bristol\nThe post Lost Daft Punk mix from 1997 discovered, restored and released: &#8220;It&#8217;s n..."
+    },
+    {
+      "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
+      "link": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-28 09:32",
+      "summary": "\nThe musician, who played with the Manchester punk band from 1992 to 2006, had been diagnosed with prostate cancer five years ago\nThe post Former Buzzcocks drummer Phil Barker dies aged 61 appeared fi..."
+    },
+    {
+      "title": "Where to Watch the 100th Macy\u2019s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton\u00a0Tribute",
+      "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 09:30",
+      "summary": "The centennial event will take place Saturday, Nov. 28, at 8:30 a.m. ET on NBC and Telemundo, but you can watch across several streaming platforms with a free trial."
+    },
+    {
+      "title": "\u201cSmall group of organised criminals\u201d sought over Don Toliver show evacuation at Manchester\u2019s Co-op Live",
+      "link": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-28 08:36",
+      "summary": "\nPolice are looking to contact more than 100 concertgoers and are investigating similar incidents at two of the rapper\u2019s European shows\nThe post &#8220;Small group of organised criminals&#8221; sought..."
+    },
+    {
+      "title": "The Killers\u2019 Dave Keuning Says He Survived a Major Stroke: \u2018By Some Miracle I Am\u00a0Fine\u2019",
+      "link": "https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 06:32",
+      "summary": "The guitarist says doctors gave him a 40% chance of survival \u2014 and that the first thing he checked after surgery was whether he could still play."
+    },
+    {
+      "title": "Olivia Rodrigo Shares Second Holiday Song \u2018Miss This Christmas\u2019 on Amazon\u00a0Music",
+      "link": "https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 00:41",
+      "summary": "The new track follows the pop star\u2019s debut holiday song, \u201cTake Me Home (4 Christmas).\u201d"
+    },
+    {
       "title": "Brandy Returns in \u2018Christmas Everyday: Married and Bright\u2019 \u2014 Stream Lifetime Holiday Movie Online Free\u00a0Here",
       "link": "https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
       "source": "Billboard",
@@ -1169,46 +1321,6 @@
       "category": "general",
       "published": "2026-11-27 23:39",
       "summary": "\u201cI\u2019m free now they\u2019ve finally taken their foot off the tiger\u2019s neck,\u201d frontman Jes\u00fas Ortiz Paz wrote in Spanish on Instagram."
-    },
-    {
-      "title": "Black Friday Deal: Amazon Marks Down AMC+ Subscription to Just $1.99/Month, A 75%\u00a0Savings",
-      "link": "https://www.billboard.com/culture/product-recommendations/amc-plus-2026-streaming-deals-black-friday-online-1236390413/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 22:38",
-      "summary": "For Black Friday, get AMC+ for cheap to stream The Walking Dead, Interview With the Vampire, Dark Winds, Gangs of London and original music programming."
-    },
-    {
-      "title": "Soul Train Awards 2026: Here\u2019s Where to Watch the Awards Ceremony Online\u00a0Free",
-      "link": "https://www.billboard.com/culture/product-recommendations/soul-train-awards-2026-nov-how-to-watch-live-online-free-1236388588/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 22:33",
-      "summary": "Hosted by Anthony Anderson, stream the 37th edition of the Soul Train Awards on Nov. 27."
-    },
-    {
-      "title": "FOX One Black Friday Deal: Here\u2019s How to Save 75% Off a Streaming\u00a0Subscription",
-      "link": "https://www.billboard.com/culture/product-recommendations/fox-one-2026-streaming-deals-black-friday-online-1236390396/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 21:01",
-      "summary": "Watch FOX, FOX News, FOX Sports, TMZ and original music programming for just $4.99 per month (was $19.99 per month)."
-    },
-    {
-      "title": "Best Black Friday Audio Deals 2026: Save Up to 60% Off Bose, Apple & Beats, Sonos, Sony &\u00a0More\u00a0Online",
-      "link": "https://www.billboard.com/culture/product-recommendations/best-black-friday-2026-nov-audio-headphones-deals-online-1236390314/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 20:09",
-      "summary": "Shop the best Black Friday headphones, earbuds, soundbars, turntables and other audio deals \u2014\u00a0save up to 60% off the top brands."
-    },
-    {
-      "title": "Goo Goo Dolls Fans Slam NBC Over Thanksgiving Halftime Show Snub: \u2018Badly\u00a0Handled\u2019",
-      "link": "https://www.billboard.com/music/music-news/goo-goo-dolls-fans-slam-thanksgiving-halftime-show-snub-1236390401/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 19:59",
-      "summary": "The network aired just 90 seconds of the band's performance in favor of Aaron Rodgers coverage."
     },
     {
       "title": "Watch Goo Goo Dolls\u2019 Complete NFL Halftime Show",
@@ -1227,36 +1339,12 @@
       "summary": "Ticketmaster's 2026 Black Friday and holiday sale offers up to 50% off select concert and event tickets, plus two-for-one and four-pack deals through December 31st.\nTicketmaster Launches Black Friday ..."
     },
     {
-      "title": "Amazon Just Dropped One-Cent Deals (No, Really) for Black Friday: Shop\u00a0Here",
-      "link": "https://www.billboard.com/culture/product-recommendations/amazon-haul-one-cent-deals-black-friday-2026-offer-products-1236390364/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 18:44",
-      "summary": "The retailer has clothing, jewelry and home decor items discounted to just one penny for a limited time."
-    },
-    {
-      "title": "Justin Timberlake Explains Why He Was \u2018Reluctant\u2019 to Make New Docuseries During \u2018Tonight Show\u2019\u00a0Interview",
-      "link": "https://www.billboard.com/music/pop/justin-timberlake-tonight-show-documentary-series-interview-1236390349/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 17:34",
-      "summary": "The singer told Jimmy Fallon why he was initially hesitant to open up about his private life in the upcoming four-part documentary series."
-    },
-    {
       "title": "Mastodon follow Grammy nomination and \u2018GTA 6\u2019 appearance with first UK and European tour in eight years",
       "link": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
       "source": "NME",
       "category": "general",
       "published": "2026-11-27 17:24",
       "summary": "\nTickets are on sale now \nThe post Mastodon follow Grammy nomination and &#8216;GTA 6&#8217; appearance with first UK and European tour in eight years appeared first on NME."
-    },
-    {
-      "title": "NFL Black Friday Game 2026: Here\u2019s Where to Watch Denver Broncos vs. Pittsburgh Steelers Live Online\u00a0Free",
-      "link": "https://www.billboard.com/culture/product-recommendations/nfl-black-friday-game-2026-den-pit-watch-live-online-free-1236386330/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 17:00",
-      "summary": "For Black Friday, watch the DEN Broncos take on the PIT Steelers on Friday, Nov. 27 \u2014 keep an eye out for possible celebrity sightings too."
     },
     {
       "title": "Olivia Rodrigo Delivers Another Christmas Song",
@@ -1465,95 +1553,7 @@
       "category": "general",
       "published": "2026-11-27 12:49",
       "summary": "In addition, Paramount+ and Peacock start at $2.99/month.\nBlack Friday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month\nEddie Fu"
-    },
-    {
-      "title": "Echo & The Bunnymen and Happy Mondays announce joint 2027 UK \u2018greatest hits\u2019 tour",
-      "link": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 12:30",
-      "summary": "\nDates include a stop at London\u2019s O2 Brixton Academy and two shows in Edinburgh\nThe post Echo &#038; The Bunnymen and Happy Mondays announce joint 2027 UK &#8216;greatest hits&#8217; tour appeared fir..."
-    },
-    {
-      "title": "Best Black Friday Headphone Deals Still Live: Sony, Bose, and Beats",
-      "link": "https://consequence.net/2026/11/best-black-friday-headphone-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 12:25",
-      "summary": "Take advantage of great deals on the Bose QuietComfort (2nd Gen), Sony WH-1000XM6, and Beats Studio Pro.\nBest Black Friday Headphone Deals Still Live: Sony, Bose, and Beats\nEddie Fu"
-    },
-    {
-      "title": "Best Black Friday AirPods Deals Still Live Before Cyber Monday",
-      "link": "https://consequence.net/2026/11/best-black-friday-airpods-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 12:20",
-      "summary": "The best current deals are a record-low discount on Apple AirPods Pro 3 and 24% off AirPods Max 2.\nBest Black Friday AirPods Deals Still Live Before Cyber Monday\nEddie Fu"
-    },
-    {
-      "title": "11 Rarest Rock + Metal Albums Out Record Store Day: Black Friday",
-      "link": "https://loudwire.com/rock-metal-albums-least-most-likely-find-record-store-day-black-friday/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-27 12:00",
-      "summary": "Rob Carroll photo/Record Store Day"
-    },
-    {
-      "title": "Lana Del Rey shares Thanksgiving update on incoming new albums: \u201cIt feels meant to be \u2013 it makes me wonder where I would even go after this\u201d",
-      "link": "https://www.nme.com/news/music/lana-del-rey-shares-thanksgiving-update-on-incoming-new-albums-it-feels-meant-to-be-it-makes-me-wonder-where-i-would-even-go-after-this-3977104",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 11:58",
-      "summary": "\nShe also said she was \"close to wrapping up, although they did take so many unexpected turns over the years\u201d\nThe post Lana Del Rey shares Thanksgiving update on incoming new albums: \u201cIt feels meant t..."
-    },
-    {
-      "title": "Billy from \u2018School Of Rock\u2019 is a country musician now \u2013 and Jack Black is on his new EP",
-      "link": "https://www.nme.com/news/film/school-of-rock-brian-falduto-jack-black-reunion-gay-country-music-3977105",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 11:57",
-      "summary": "\nBrian Falduto has been releasing music since 2020\nThe post Billy from &#8216;School Of Rock&#8217; is a country musician now \u2013 and Jack Black is on his new EP appeared first on NME."
-    },
-    {
-      "title": "Courtney Love pays tribute to Kurt Cobain\u2019s ex-girlfriend and \u201cunsung hero of Nirvana\u201d Tracy Marander as she battles terminal cancer",
-      "link": "https://www.nme.com/news/music/courtney-love-pays-tribute-to-kurt-cobains-ex-girlfriend-and-unsung-hero-of-nirvana-tracy-marander-as-she-battles-terminal-cancer-3977093",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 11:08",
-      "summary": "\n\u201cShe gave Kurt a home and all the space in the world to make music. She believed in him before he believed in himself\u201d\nThe post Courtney Love pays tribute to Kurt Cobain&#8217;s ex-girlfriend and &#8..."
-    },
-    {
-      "title": "Mad Cool 2027 line-up announced with The Strokes, The xx, Tame Impala, Faith No More, ENHYPEN and loads more",
-      "link": "https://www.nme.com/news/music/mad-cool-2027-line-up-announced-the-strokes-the-xx-tame-impala-faith-no-more-enhyphen-more-3977083",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 09:57",
-      "summary": "\nOther big names on the bill include Raye, Sombr, Primus, Kneecap and IDLES\nThe post Mad Cool 2027 line-up announced with The Strokes, The xx, Tame Impala, Faith No More, ENHYPEN and loads more appear..."
-    },
-    {
-      "title": "Olivia Rodrigo Drops Official Version of Melancholy \u2018Miss This Christmas\u2019 on Amazon Music",
-      "link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-miss-this-christmas-amazon-music-1235664984/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 05:02",
-      "summary": "Earlier this week, the singer debuted the piano ballad at a Nashville concert"
-    },
-    {
-      "title": "Watch Wu-Tang Clan Perform \u2018Triumph,\u2019 \u2018Bring Da Ruckus\u2019 at NFL Thanksgiving Halftime Show",
-      "link": "https://www.rollingstone.com/music/music-news/wu-tang-clan-nfl-thanksgiving-game-halftime-show-1235664856/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-26 20:21",
-      "summary": "The New York hip-hop group were joined by Red Hot Chili Peppers' Chad Smith on drums"
-    },
-    {
-      "title": "Watch Wu-Tang Clan Perform the 2026 NFL Thanksgiving Day Halftime Show",
-      "link": "https://pitchfork.com/story/watch-wu-tang-clan-perform-the-nfl-thanksgiving-day-halftime-show/",
-      "source": "Pitchfork",
-      "category": "general",
-      "published": "2026-11-26 20:19",
-      "summary": "The New York group took the stage in Detroit for the Bears vs. Lions football game"
     }
   ],
-  "last_updated": "2026-11-28T00:25:47.317329"
+  "last_updated": "2026-11-28T22:44:13.225014"
 }

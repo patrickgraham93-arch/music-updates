@@ -11,16 +11,6 @@
       "album_type": "single"
     },
     {
-      "name": "Subliminals",
-      "artists": "Pz', Don Toliver",
-      "release_date": "2026-11-27",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bdd5d9ec41523712f9f3dabe",
-      "spotify_url": "https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd",
-      "apple_music_url": "https://music.apple.com/us/album/subliminals-single/6838809173?uo=4",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "Vault 6",
       "artists": "6LACK",
       "release_date": "2026-11-27",
@@ -28,6 +18,16 @@
       "spotify_url": "https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo",
       "apple_music_url": "https://music.apple.com/us/search?term=Vault%206%206LACK",
       "total_tracks": 5,
+      "album_type": "single"
+    },
+    {
+      "name": "Subliminals",
+      "artists": "Pz', Don Toliver",
+      "release_date": "2026-11-27",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bdd5d9ec41523712f9f3dabe",
+      "spotify_url": "https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd",
+      "apple_music_url": "https://music.apple.com/us/album/subliminals-single/6838809173?uo=4",
+      "total_tracks": 1,
       "album_type": "single"
     },
     {
@@ -406,7 +406,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273cd8cf79f94a1c12a26c64ac6",
       "spotify_url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd",
-      "apple_music_url": "https://music.apple.com/us/album/ya-hit-feat-drake-travis-scott-loe-shimmy-single/6831872688?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Ya%20Hit%20Future",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -441,16 +441,6 @@
       "album_type": "album"
     },
     {
-      "name": "Aloe Vera (feat. Asake)",
-      "artists": "Skepta, Asake, Vanco, Lex Luger",
-      "release_date": "2026-11-06",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735a800118f925e41820664b5c",
-      "spotify_url": "https://open.spotify.com/album/3AMytGAfYyeuhPdR9iWRhb",
-      "apple_music_url": "https://music.apple.com/us/search?term=Aloe%20Vera%20Skepta",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "Black Samson: The Saga Continues",
       "artists": "Mathematics, Wu-Tang Clan",
       "release_date": "2026-11-06",
@@ -459,6 +449,16 @@
       "apple_music_url": "https://music.apple.com/us/search?term=Black%20Samson%3A%20The%20Saga%20Continues%20Mathematics",
       "total_tracks": 10,
       "album_type": "album"
+    },
+    {
+      "name": "Aloe Vera (feat. Asake)",
+      "artists": "Skepta, Asake, Vanco, Lex Luger",
+      "release_date": "2026-11-06",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735a800118f925e41820664b5c",
+      "spotify_url": "https://open.spotify.com/album/3AMytGAfYyeuhPdR9iWRhb",
+      "apple_music_url": "https://music.apple.com/us/search?term=Aloe%20Vera%20Skepta",
+      "total_tracks": 1,
+      "album_type": "single"
     },
     {
       "name": "Grain of Salt",
@@ -486,7 +486,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273fe7d4a2330cde741ffcfe3f9",
       "spotify_url": "https://open.spotify.com/album/58X6r78Vbiy8zUzGZ1nCUN",
-      "apple_music_url": "https://music.apple.com/us/search?term=You%20Make%20Me%20Fivio%20Foreign",
+      "apple_music_url": "https://music.apple.com/us/album/you-make-me-feat-the-fire-choir-single/6830348862?uo=4",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -756,7 +756,7 @@
       "release_date": "2026-10-16",
       "image": "https://i.scdn.co/image/ab67616d0000b273ecfc27fbfdc6b4c0bbacab7a",
       "spotify_url": "https://open.spotify.com/album/3aOq7YwgI0lUGkmQmGno7I",
-      "apple_music_url": "https://music.apple.com/us/album/chiltern-firehouse-single/6832164060?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=Chiltern%20Firehouse%20.%20fakemink",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -796,7 +796,7 @@
       "release_date": "2026-10-16",
       "image": "https://i.scdn.co/image/ab67616d0000b2736e5b5f1228113827136b6951",
       "spotify_url": "https://open.spotify.com/album/1idkI5gS8c5P7CAWzF4TjU",
-      "apple_music_url": "https://music.apple.com/us/album/left-right-feat-big-sean-single/6820277776?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=LEFT%20RIGHT%20OHGEESY",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -806,7 +806,7 @@
       "release_date": "2026-10-16",
       "image": "https://i.scdn.co/image/ab67616d0000b273aeca9eb7c96a4bbe7682fba5",
       "spotify_url": "https://open.spotify.com/album/1LHFpC2rfMkx72OwSODiiJ",
-      "apple_music_url": "https://music.apple.com/us/album/prada-single/6818273828?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=prada%20Lil%20Peep",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -856,7 +856,7 @@
       "release_date": "2026-10-16",
       "image": "https://i.scdn.co/image/ab67616d0000b273c6d937759917bf11ffbd4b08",
       "spotify_url": "https://open.spotify.com/album/6ZW1rnFAUwGUHFcqJ9skJu",
-      "apple_music_url": "https://music.apple.com/us/album/things-dont-change-music-inspired-by-laikas-wildwood/6825132949?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=%27Things%20Don%27t%20Change%27%20%28Music%20Inspired%20by%20LAIKA%27s%20Wildwood%29%20Amin%C3%A9",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -1026,7 +1026,7 @@
       "release_date": "2026-10-02",
       "image": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
       "spotify_url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI",
-      "apple_music_url": "https://music.apple.com/us/search?term=HABIBTI%20%28FOMO%29%20Drake",
+      "apple_music_url": "https://music.apple.com/us/album/habibti-fomo/6818059268?uo=4",
       "total_tracks": 15,
       "album_type": "album"
     },
@@ -1036,7 +1036,7 @@
       "release_date": "2026-10-02",
       "image": "https://i.scdn.co/image/ab67616d0000b2739123c8e39e04e529d2013df9",
       "spotify_url": "https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT",
-      "apple_music_url": "https://music.apple.com/us/search?term=QR%C3%96MELIFE%20Quavo",
+      "apple_music_url": "https://music.apple.com/us/album/qr%C3%B6melife/6817200688?uo=4",
       "total_tracks": 14,
       "album_type": "album"
     },
@@ -1109,26 +1109,6 @@
       "apple_music_url": "https://music.apple.com/us/search?term=House%20Music%20Quavo",
       "total_tracks": 1,
       "album_type": "single"
-    },
-    {
-      "name": "Price of Pain (Luxury Edition)",
-      "artists": "Dave East, Harry Fraud",
-      "release_date": "2026-09-30",
-      "image": "https://i.scdn.co/image/ab67616d0000b27361aac5b9388d37f3357b38b3",
-      "spotify_url": "https://open.spotify.com/album/7tyhqj0KKgYy6GKYVhotdT",
-      "apple_music_url": "https://music.apple.com/us/search?term=Price%20of%20Pain%20Dave%20East",
-      "total_tracks": 19,
-      "album_type": "album"
-    },
-    {
-      "name": "Single (feat. Bryson Tiller)",
-      "artists": "Victoria Mon\u00e9t, Bryson Tiller",
-      "release_date": "2026-09-30",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c2fdf34da11d8672c4352320",
-      "spotify_url": "https://open.spotify.com/album/3sASMuvWLHeUM5DuX0oKW7",
-      "apple_music_url": "https://music.apple.com/us/search?term=Single%20Victoria%20Mon%C3%A9t",
-      "total_tracks": 1,
-      "album_type": "single"
     }
   ],
   "rock": [
@@ -1155,36 +1135,340 @@
   ],
   "news": [
     {
+      "title": "\u2018GTA VI\u2019 Is Officially the Biggest Video Game Soundtrack Ever",
+      "link": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 21:43",
+      "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart"
+    },
+    {
+      "title": "Woman Hospitalized After Falling From Balcony at Harry Styles\u2019 Melbourne Concert",
+      "link": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 20:46",
+      "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium"
+    },
+    {
+      "title": "\u2018Grand Theft Auto VI: The Album\u2019 Becomes First Game Soundtrack to Hit No. 1 on Billboard\u00a0200",
+      "link": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 20:35",
+      "summary": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10."
+    },
+    {
+      "title": "Mastodon\u2019s Brann Dailor Shares Health Update After Heart Surgery: \u2018Get Your Ticker\u00a0Checked\u2019",
+      "link": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 19:57",
+      "summary": "The 51-year-old drummer said doctors recently found an aneurysm near his heart."
+    },
+    {
+      "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at\u00a0Concert",
+      "link": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 18:45",
+      "summary": "The incident occurred during the pop superstar\u2019s Melbourne show on Nov. 28."
+    },
+    {
+      "title": "My Favorite Pocket E-Readers Are Down to $55 for Cyber Monday",
+      "link": "https://consequence.net/2026/11/black-friday-pocket-e-reader-deals-xteink-x3-x4-classic/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 18:05",
+      "summary": "The X3 and X4 Classic are discounted to a starting price of $54.87. \nMy Favorite Pocket E-Readers Are Down to $55 for Cyber Monday\nEddie Fu"
+    },
+    {
+      "title": "Skipping GTA 6? Save Up to 59% on Other Top PS5 Games for Cyber Monday",
+      "link": "https://consequence.net/2026/11/best-black-friday-ps5-game-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 17:58",
+      "summary": "The sale, which features hits for under $30, also includes Marvel's Wolverine and Ghost of Y\u014dtei.\nSkipping GTA 6? Save Up to 59% on Other Top PS5 Games for Cyber Monday\nEddie Fu"
+    },
+    {
+      "title": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
+      "link": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 17:50",
+      "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm"
+    },
+    {
+      "title": "The Criterion Collection Is 50% Off on Amazon for Cyber Monday",
+      "link": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 17:45",
+      "summary": "The holiday sale includes KPop Demon Hunters, David Lynch's Lost Highway\u00a0and\u00a0Mulholland Drive, and a complete Kubrick set.\nThe Criterion Collection Is 50% Off on Amazon for Cyber Monday\nEddie Fu"
+    },
+    {
+      "title": "Best Cyber Monday Kindle Deals 2026: Save Up to 41%",
+      "link": "https://consequence.net/2026/11/best-black-friday-kindle-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 17:33",
+      "summary": "The Kindle Colorsoft is discounted to a record low price.\nBest Cyber Monday Kindle Deals 2026: Save Up to 41%\nEddie Fu"
+    },
+    {
+      "title": "Kelly Osbourne Issues First Comment on Split With Sid Wilson",
+      "link": "https://loudwire.com/kelly-osbourne-first-comment-sid-wilson-split/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-11-29 17:20",
+      "summary": "Amy Sussman, Getty Images / Jesse Grant, Getty Images"
+    },
+    {
+      "title": "Cyber Monday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month",
+      "link": "https://consequence.net/2026/11/best-black-friday-streaming-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 17:14",
+      "summary": "In addition, Paramount+ and Peacock start at $2.99/month.\nCyber Monday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month\nEddie Fu"
+    },
+    {
+      "title": "Best Cyber Monday Headphone Deals 2026: Sony, Bose, and Beats",
+      "link": "https://consequence.net/2026/11/best-black-friday-headphone-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 16:31",
+      "summary": "Take advantage of great deals on the Bose QuietComfort (2nd Gen), Sony WH-1000XM6, and Beats Studio Pro.\nBest Cyber Monday Headphone Deals 2026: Sony, Bose, and Beats\nEddie Fu"
+    },
+    {
+      "title": "Best Cyber Monday AirPods Deals 2026: AirPods Pro 3 and AirPods Max 2 Hit Record Lows",
+      "link": "https://consequence.net/2026/11/best-black-friday-airpods-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 16:20",
+      "summary": "The best deals are all-time low prices on Apple AirPods Pro 3 and AirPods Max 2.\nBest Cyber Monday AirPods Deals 2026: AirPods Pro 3 and AirPods Max 2 Hit Record Lows\nEddie Fu"
+    },
+    {
+      "title": "Mike Love\u2019s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
+      "link": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 16:17",
+      "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed"
+    },
+    {
+      "title": "Watch the University of Illinois Marching Band Cover Sufjan Stevens\u2019 \u201cChicago\u201d",
+      "link": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago/",
+      "source": "Pitchfork",
+      "category": "general",
+      "published": "2026-11-29 15:41",
+      "summary": "A rescheduled Macy\u2019s Thanksgiving Day Parade couldn\u2019t stop the Marching Illini from feeling the Illinoise"
+    },
+    {
+      "title": "Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery",
+      "link": "https://consequence.net/2026/11/brann-dailor-mastodon-heart-surgery/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 15:41",
+      "summary": "Dailor's cardiologist discovered a potentially deadly aortic aneurysm during a recent routine checkup. \nMastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery\nAlex Young"
+    },
+    {
+      "title": "Katseye Postpone Mexico City Show Due to Illness",
+      "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 15:41",
+      "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement"
+    },
+    {
+      "title": "Why Kelly Osbourne Says She Has Ozzy's 'Demons' + 'Blessings'",
+      "link": "https://loudwire.com/kelly-osbourne-ozzy-demons-blessings/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-11-29 15:28",
+      "summary": "Jeff Spicer, Getty Images / Dia Dipasupil, Getty Images"
+    },
+    {
+      "title": "Beats Headphones Are Up to 50% Off for Cyber Monday",
+      "link": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 15:20",
+      "summary": "The Beats Studio Pro and Beats Solo 4 are both available for half price.\nBeats Headphones Are Up to 50% Off for Cyber Monday\nEddie Fu"
+    },
+    {
+      "title": "Best Cyber Monday 2026 iPad Deals on Amazon",
+      "link": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 15:11",
+      "summary": "The best deals are on the base iPad, iPad Air, iPad mini, and 11-inch iPad Pro.\nBest Cyber Monday 2026 iPad Deals on Amazon\nEddie Fu"
+    },
+    {
+      "title": "Best Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
+      "link": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 15:07",
+      "summary": "Check out all-time low discounts on portable Bose and JBL models.\nBest Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats\nEddie Fu"
+    },
+    {
+      "title": "The Apple Watch Series 12 Is $100 Off for Cyber Monday",
+      "link": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 15:02",
+      "summary": "The new flagship features faster Siri AI alongside more frequent and accurate measurement of health metrics.\nThe Apple Watch Series 12 Is $100 Off for Cyber Monday\nEddie Fu"
+    },
+    {
+      "title": "Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
+      "link": "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-29 11:40",
+      "summary": "\nSix public figures have each selected 10 objects to celebrate the opening of the museum\u2019s new home in Smithfield\nThe post Damon Albarn and Ian McKellen among stars for free audio tours of must-see ob..."
+    },
+    {
+      "title": "Metallica may start writing new music \u201cpretty soon\u201d, teases Robert Trujillo: \u201cIt feels right\u201d",
+      "link": "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-29 10:36",
+      "summary": "\nThe bassist has revealed that he, Kirk Hammett and James Hetfield have already been developing ideas\nThe post Metallica may start writing new music \u201cpretty soon\u201d, teases Robert Trujillo: \u201cIt feels ri..."
+    },
+    {
+      "title": "Jamie Miller\u2019s \u2018Babydoll\u2019 is Longest-Running U.K. No. 1 by a Welsh Act in 56\u00a0Years",
+      "link": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 10:36",
+      "summary": "The last Welsh act to achieve a six-week run came in 1971."
+    },
+    {
+      "title": "Take That Score 10th U.K. No. 1 Album With \u2018Dreamers\u2019 With Massive Opening\u00a0Week",
+      "link": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 10:36",
+      "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list."
+    },
+    {
+      "title": "Peter Hook & The Light announce 2027 UK tour playing Joy Division\u2019s \u2018Unknown Pleasures\u2019 and \u2018Closer\u2019 in full",
+      "link": "https://www.nme.com/news/music/peter-hook-the-light-announce-2027-uk-tour-playing-joy-divisions-unknown-pleasures-and-closer-in-full-3977208",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-29 09:33",
+      "summary": "\nThe announcement follows Joy Division and New Order's induction into the Rock And Roll Hall Of Fame earlier this month\nThe post Peter Hook &#038; The Light announce 2027 UK tour playing Joy Division&..."
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85: \u201cThe deeper the joy, the deeper the sorrow\u201d",
+      "link": "https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-29 08:34",
+      "summary": "\nThe singer co-wrote some of the band's biggest hits, including \u2018Good Vibrations\u2019, \u2018California Girls\u2019 and \u2018Kokomo\u2019\nThe post The Beach Boys co-founder Mike Love dies aged 85: &#8220;The deeper the joy,..."
+    },
+    {
+      "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
+      "link": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 06:29",
+      "summary": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\""
+    },
+    {
+      "title": "John Stamos, Carnie Wilson and More Remember Beach Boys\u2019 Mike\u00a0Love",
+      "link": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 05:44",
+      "summary": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85."
+    },
+    {
+      "title": "John Stamos Mourns Bandmate Mike Love: \u2018Tonight, I\u2019ll Cry Myself to Sleep\u2019",
+      "link": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 05:24",
+      "summary": "\u201cIt\u2019s been a privilege to have loved someone enough to hurt this much,\u201d longtime Beach Boys special guest writes"
+    },
+    {
+      "title": "The Beach Boys\u2019 Mike Love Dies at 85",
+      "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+      "source": "Pitchfork",
+      "category": "general",
+      "published": "2026-11-29 04:48",
+      "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades"
+    },
+    {
+      "title": "Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85",
+      "link": "https://consequence.net/2026/11/mike-love-the-beach-boys-dead/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-29 04:44",
+      "summary": "Despite controversy with bandmates, the singer and songwriter was an undeniable element in the group's success.\nMike Love, Beach Boys Singer and Co-Founding Member, Dead at 85\nTravis Bland"
+    },
+    {
+      "title": "Mike Love, Beach Boys Singer & \u2018Good Vibrations\u2019 Co-Writer, Dies at\u00a085",
+      "link": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 04:36",
+      "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death."
+    },
+    {
+      "title": "Beach Boys Frontman Mike Love Dies at Age 85",
+      "link": "https://loudwire.com/beach-boys-mike-love-dies-85/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-11-29 04:23",
+      "summary": "Jeff Bottari, Getty Images"
+    },
+    {
+      "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+      "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-29 04:20",
+      "summary": "Musician helped define the group\u2019s sublime vocal mix and co-wrote many of its most enduring songs"
+    },
+    {
+      "title": "KATSEYE Postpones Mexico City Concert Due to\u00a0Illness",
+      "link": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-29 02:51",
+      "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion."
+    },
+    {
+      "title": "Riding Along With Devo at Macy\u2019s 100th Thanksgiving Day Parade",
+      "link": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-28 23:36",
+      "summary": "Mark Mothersbaugh and Gerald Casale look back on the band's early New York days, the enduring appeal of \u201cWhip It,\u201d and a holiday appearance they never expected"
+    },
+    {
+      "title": "Dolly Parton\u2019s Sister Reacts to \u2018Jolene\u2019 Duet From 2026 Soul Train\u00a0Awards",
+      "link": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 23:14",
+      "summary": "\"If you\u2019re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon."
+    },
+    {
+      "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday\u00a0Deal",
+      "link": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-28 22:51",
+      "summary": "Here's how to score a rare $50 discount on the newest Switch console."
+    },
+    {
       "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
       "link": "https://loudwire.com/suicide-silence-chris-garza-exits-band-mid-tour-statement/",
       "source": "Loudwire",
       "category": "rock",
       "published": "2026-11-28 21:58",
       "summary": "PHOTO CREDIT: Chris Michael Media, YouTube: Garza Podcast"
-    },
-    {
-      "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid\u00a0Wilson",
-      "link": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 20:26",
-      "summary": "The former couple, who share a young son, called off their engagement earlier this year."
-    },
-    {
-      "title": "Here\u2019s Where to Watch WWE Survivor Series: WarGames 2026 Live Online\u00a0Free",
-      "link": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 20:00",
-      "summary": "Don't miss The Bloodline vs. The 946, as well as Dwayne \"The Rock\" Johnson's 30th anniversary of his WWE debut."
-    },
-    {
-      "title": "Ye Releases New Song \u2018Out of My Mind\u2019: Stream It\u00a0Here",
-      "link": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 18:28",
-      "summary": "The track marks the superstar rapper\u2019s second solo release since his March 2026 album, Bully."
     },
     {
       "title": "Devo Bring \u2018Whip It\u2019 to Thanksgiving Day Parade",
@@ -1195,14 +1479,6 @@
       "summary": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade"
     },
     {
-      "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free",
-      "link": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-28 17:29",
-      "summary": "Tonight's hour-long special features the band performing songs from across their extensive catalogue, alongside tracks from new album, Carnaval De Luz"
-    },
-    {
       "title": "Janelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn\u2019t Host \u201cFree Palestine Tour\u201d",
       "link": "https://consequence.net/2026/11/letter-supporting-macklemore/",
       "source": "Consequence",
@@ -1211,44 +1487,12 @@
       "summary": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more.\nJanelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter t..."
     },
     {
-      "title": "RAYE Sets the Mood at 2026 Macy\u2019s Thanksgiving Day Parade With \u2018Joy\u2019",
-      "link": "https://www.billboard.com/music/music-news/raye-2026-macys-thanksgiving-day-parade-joy-1236390509/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 17:08",
-      "summary": "The British singer-songwriter performed alongside her sisters, Amma and Absolutely, in New York City on Nov. 28."
-    },
-    {
-      "title": "Queen Latifah Performs \u2018U.N.I.T.Y.\u2019 at Thanksgiving Day Parade",
-      "link": "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-28 16:20",
-      "summary": "Fresh off Rock Hall induction, rap legend delivers her 1993 single from the Peacock float at postponed parade"
-    },
-    {
-      "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train\u00a0Awards",
-      "link": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 16:01",
-      "summary": "During its celebration of \"love, peace and soul,\" BET also revealed establishment of the Chaka Khan Humanitarian Award."
-    },
-    {
       "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
       "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
       "source": "Consequence",
       "category": "general",
       "published": "2026-11-28 15:37",
       "summary": "The R&#38;B singer goes face-to-face with an evil Sony Music executive in the outlandish web game.\nGinuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game\nTravis Bland"
-    },
-    {
-      "title": "Raye Opens Macy\u2019s Thanksgiving Day Parade With \u2018Joy\u2019",
-      "link": "https://www.rollingstone.com/music/music-news/raye-macys-thanksgiving-day-parade-amma-absolutely-1235664291/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-28 14:39",
-      "summary": "The South London singer was joined by her sisters Amma and Absolutely in a Central Park tunnel"
     },
     {
       "title": "Morrissey writes to Queen Mary University to end \u201cgrotesque\u201d sepsis experiments on mice",
@@ -1275,14 +1519,6 @@
       "summary": "\nThe musician, who played with the Manchester punk band from 1992 to 2006, had been diagnosed with prostate cancer five years ago\nThe post Former Buzzcocks drummer Phil Barker dies aged 61 appeared fi..."
     },
     {
-      "title": "Where to Watch the 100th Macy\u2019s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton\u00a0Tribute",
-      "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 09:30",
-      "summary": "The centennial event will take place Saturday, Nov. 28, at 8:30 a.m. ET on NBC and Telemundo, but you can watch across several streaming platforms with a free trial."
-    },
-    {
       "title": "\u201cSmall group of organised criminals\u201d sought over Don Toliver show evacuation at Manchester\u2019s Co-op Live",
       "link": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
       "source": "NME",
@@ -1291,269 +1527,13 @@
       "summary": "\nPolice are looking to contact more than 100 concertgoers and are investigating similar incidents at two of the rapper\u2019s European shows\nThe post &#8220;Small group of organised criminals&#8221; sought..."
     },
     {
-      "title": "The Killers\u2019 Dave Keuning Says He Survived a Major Stroke: \u2018By Some Miracle I Am\u00a0Fine\u2019",
-      "link": "https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 06:32",
-      "summary": "The guitarist says doctors gave him a 40% chance of survival \u2014 and that the first thing he checked after surgery was whether he could still play."
-    },
-    {
-      "title": "Olivia Rodrigo Shares Second Holiday Song \u2018Miss This Christmas\u2019 on Amazon\u00a0Music",
-      "link": "https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 00:41",
-      "summary": "The new track follows the pop star\u2019s debut holiday song, \u201cTake Me Home (4 Christmas).\u201d"
-    },
-    {
-      "title": "Brandy Returns in \u2018Christmas Everyday: Married and Bright\u2019 \u2014 Stream Lifetime Holiday Movie Online Free\u00a0Here",
-      "link": "https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 23:48",
-      "summary": "Premiering Nov. 28, the new film is a follow-up to last year's holiday hit, Christmas Everyday."
-    },
-    {
-      "title": "Fuerza Regida Announces \u2018Pisteando Con La Regida Vol. 4\u2019 After Partial Legal Victory Against Rancho\u00a0Humilde",
-      "link": "https://www.billboard.com/music/latin/fuerza-regida-pisteando-con-la-regida-vol-4-rancho-humilde-1236390434/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-27 23:39",
-      "summary": "\u201cI\u2019m free now they\u2019ve finally taken their foot off the tiger\u2019s neck,\u201d frontman Jes\u00fas Ortiz Paz wrote in Spanish on Instagram."
-    },
-    {
-      "title": "Watch Goo Goo Dolls\u2019 Complete NFL Halftime Show",
-      "link": "https://www.rollingstone.com/music/music-news/goo-goo-dolls-complete-nfl-halftime-show-iris-slide-1235665349/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 19:58",
-      "summary": "The band performed \"Iris,\" \"Broadway,\" and \"Slide\" during the Kansas City Chiefs vs. Buffalo Bills game as the broadcast was cut by NBC"
-    },
-    {
-      "title": "Ticketmaster Launches Black Friday 2026 Sale",
-      "link": "https://consequence.net/2026/11/ticketmaster-black-friday-2026-sale/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 19:39",
-      "summary": "Ticketmaster's 2026 Black Friday and holiday sale offers up to 50% off select concert and event tickets, plus two-for-one and four-pack deals through December 31st.\nTicketmaster Launches Black Friday ..."
-    },
-    {
       "title": "Mastodon follow Grammy nomination and \u2018GTA 6\u2019 appearance with first UK and European tour in eight years",
       "link": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
       "source": "NME",
       "category": "general",
       "published": "2026-11-27 17:24",
       "summary": "\nTickets are on sale now \nThe post Mastodon follow Grammy nomination and &#8216;GTA 6&#8217; appearance with first UK and European tour in eight years appeared first on NME."
-    },
-    {
-      "title": "Olivia Rodrigo Delivers Another Christmas Song",
-      "link": "https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/",
-      "source": "Pitchfork",
-      "category": "general",
-      "published": "2026-11-27 16:47",
-      "summary": "Listen to \u201cMiss This Christmas\u201d"
-    },
-    {
-      "title": "These Are the Black Friday Deals I Would Actually Buy",
-      "link": "https://consequence.net/2026/11/best-black-friday-deals-2026-editors-picks/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 16:44",
-      "summary": "AirPods Pro 3, a Disney+ and Hulu bundle, and deals on Kindle, iPad, and The Criterion Collection are among the recommendations.\nThese Are the Black Friday Deals I Would Actually Buy\nEddie Fu"
-    },
-    {
-      "title": "Santacon Documentary Takes You Back To \u201990s NYC",
-      "link": "https://www.brooklynvegan.com/santacon-documentary-takes-you-back-to-90s-nyc/",
-      "source": "Brooklyn Vegan",
-      "category": "general",
-      "published": "2026-11-27 16:32",
-      "summary": "&#8216;Santacon&#8217; doc director Seth Porges, who you might also know from \u00a0&#8220;Class Action Park,&#8221; stopped by to tell us about his new film which is premiering digitally on VEEPS."
-    },
-    {
-      "title": "The Killers Dave Keuning Reveals He Suffered \u2018Major Stroke\u2019: \u2018I Am Alive and Well\u2019",
-      "link": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-major-stroke-recovery-1235665233/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 16:19",
-      "summary": "\"The doctors said I had a 40% chance or survival and I would have disabilities after, but by some miracle I am fine\""
-    },
-    {
-      "title": "Heartworms explores \u201ctime, escape, limitlessness, self-reflection and rebirth\u201d on \u201cspiritual\u201d new single \u2018The Window\u2019",
-      "link": "https://www.nme.com/news/music/heartworms-releases-spiritual-new-single-the-window-listen-3977140",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 16:18",
-      "summary": "\nThe musician recently told NME that she'd \"finished recording\" her second album\nThe post Heartworms explores &#8220;time, escape, limitlessness, self-reflection and rebirth&#8221; on &#8220;spiritual..."
-    },
-    {
-      "title": "Inside SantaCon\u2019s beginnings in the \u201990s",
-      "link": "https://www.altpress.com/santacon-documentary-2026-rare-photos/",
-      "source": "Alternative Press",
-      "category": "rock",
-      "published": "2026-11-27 16:00",
-      "summary": "These days, SantaCon is an infamously hated holiday in which thousands of people dress in red and go on a bar crawl.&nbsp; It wasn\u2019t always. SantaCon began in 1994 as pure absurdism, designed to shock..."
-    },
-    {
-      "title": "The Killers\u2019 Dave Keuning Survived a \u201cMajor Stroke\u201d This Month",
-      "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
-      "source": "Pitchfork",
-      "category": "general",
-      "published": "2026-11-27 15:58",
-      "summary": "The group\u2019s co-founding guitarist says doctors gave him a \u201c40% chance of survival\u201d"
-    },
-    {
-      "title": "The Killers\u2019 Dave Keuning speaks out after surviving a life-threatening stroke",
-      "link": "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 15:32",
-      "summary": "\n\"By some miracle I am fine\"\nThe post The Killers\u2019 Dave Keuning speaks out after surviving a life-threatening stroke appeared first on NME."
-    },
-    {
-      "title": "Former Buzzcocks Drummer Phil Barker\u00a0Dead at 65",
-      "link": "https://www.rollingstone.com/music/music-news/phil-barker-buzzcocks-drummer-obituary-1235665168/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 15:30",
-      "summary": "The musician performed in the British punk rock band for 14 years and recorded on five of their albums"
-    },
-    {
-      "title": "The Criterion Collection Is 50% Off on Amazon for Black Friday",
-      "link": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 15:21",
-      "summary": "The holiday sale includes KPop Demon Hunters, David Lynch's Lost Highway\u00a0and\u00a0Mulholland Drive, and a complete Kubrick set.\nThe Criterion Collection Is 50% Off on Amazon for Black Friday\nEddie Fu"
-    },
-    {
-      "title": "Pz\u2019 Recruits Don Toliver for New Song \u201cSubliminals\u201d",
-      "link": "https://pitchfork.com/story/pz-recruits-don-toliver-for-new-song-subliminals/",
-      "source": "Pitchfork",
-      "category": "general",
-      "published": "2026-11-27 15:08",
-      "summary": "The Georgia model-turned-rapper seals a big year off the back of No Turning Back"
-    },
-    {
-      "title": "The Apple Watch Series 12 Is $100 Off for Black Friday",
-      "link": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 15:07",
-      "summary": "The new flagship features faster Siri AI alongside more frequent and accurate measurement of health metrics.\nThe Apple Watch Series 12 Is $100 Off for Black Friday\nEddie Fu"
-    },
-    {
-      "title": "Watch \u2018Sesame Street\u2019 Pay Homage to Mariah Carey\u2019s \u2018All I Want for Christmas Is You\u2019",
-      "link": "https://www.rollingstone.com/music/music-news/sesame-street-mariah-carey-christmas-song-homage-1235665152/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 14:57",
-      "summary": "This year the characters need the letter \"U\" to help the holidays stay festive and bright"
-    },
-    {
-      "title": "My Favorite Pocket E-Readers Are Down to $55 for Black Friday",
-      "link": "https://consequence.net/2026/11/black-friday-pocket-e-reader-deals-xteink-x3-x4-classic/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 14:56",
-      "summary": "The X3 and X4 Classic are discounted to a starting price of $54.87. \nMy Favorite Pocket E-Readers Are Down to $55 for Black Friday\nEddie Fu"
-    },
-    {
-      "title": "Watch Cage The Elephant\u2019s stripped-back cover of Fontaines D.C. and Rosal\u00eda\u2019s \u2018Where Is Gone?\u2019",
-      "link": "https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 14:49",
-      "summary": "\nThe US band's next album, 'Dying In Reverse', arrives early next year\nThe post Watch Cage The Elephant&#8217;s stripped-back cover of Fontaines D.C. and Rosal\u00eda&#8217;s &#8216;Where Is Gone?&#8217; a..."
-    },
-    {
-      "title": "The Killers\u2019 Dave Keuning Reveals He Survived a Life-Threatening Stroke",
-      "link": "https://consequence.net/2026/11/the-killers-dave-keuning-survived-life-threatening-stroke/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 14:45",
-      "summary": "The band's longtime guitarist suffered the stroke two weeks ago and was given only a 40% chance to live.\nThe Killers&#8217; Dave Keuning Reveals He Survived a Life-Threatening Stroke\nAlex Young"
-    },
-    {
-      "title": "Watch Justin Timberlake Reluctantly Sing Backstreet Boys on \u2018Fallon\u2019: \u2018This is Sacrilegious\u2019",
-      "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-upcoming-doc-series-interview-fallon-1235665140/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-27 14:33",
-      "summary": "The pop star took over The Tonight Show on Thanksgiving with an interview, performances, and sketches"
-    },
-    {
-      "title": "Skipping GTA 6? Save Up to 59% on Other Top PS5 Games for Black Friday",
-      "link": "https://consequence.net/2026/11/best-black-friday-ps5-game-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 14:29",
-      "summary": "The sale, which features hits for under $30, also includes Marvel's Wolverine and Ghost of Y\u014dtei.\nSkipping GTA 6? Save Up to 59% on Other Top PS5 Games for Black Friday\nEddie Fu"
-    },
-    {
-      "title": "Mad Cool Festival Reveals 2027 Lineup with The Strokes, Tame Impala & Faith No More",
-      "link": "https://consequence.net/2026/11/mad-cool-festival-2027-lineup-the-strokes-tame-impala-faith-no-more/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 14:15",
-      "summary": "The xx, RAYE, IDLES, Primus, Kneecap, The Mars Volta, and Placebo will also play the Madrid festival.\nMad Cool Festival Reveals 2027 Lineup with The Strokes, Tame Impala &#038; Faith No More\nAlex Youn..."
-    },
-    {
-      "title": "Ed Maverick on Making Music, Making Money, and Making it Matter With New Album Sin Agua Es Ruta Yerma",
-      "link": "https://consequence.net/2026/11/ed-maverick-sin-agua-es-ruta-yerma-interview/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 14:14",
-      "summary": "The Chihuahua native is thinking as much about what he can accomplish beyond music as what he can accomplish through it.\nEd Maverick on Making Music, Making Money, and Making it Matter With New Album ..."
-    },
-    {
-      "title": "Best Black Friday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
-      "link": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 13:44",
-      "summary": "Check out all-time low discounts on portable Bose and JBL models.\nBest Black Friday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats\nEddie Fu"
-    },
-    {
-      "title": "9 New Rock + Metal Tours Announced This Past Week",
-      "link": "https://loudwire.com/new-rock-metal-tours-announced-nov-20-26-2026/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-27 13:37",
-      "summary": "Theo Wargo, Getty Images, Jason Kempin, Getty Images"
-    },
-    {
-      "title": "Best Black Friday 2026 iPad Deals Live on Amazon",
-      "link": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 13:35",
-      "summary": "The best deals are on the base iPad, iPad Air, iPad mini, and 11-inch iPad Pro.\nBest Black Friday 2026 iPad Deals Live on Amazon\nEddie Fu"
-    },
-    {
-      "title": "What Metal Subgenre Are You Based on Your Zodiac Sign?",
-      "link": "https://loudwire.com/metal-subgenre-match-zodiac-sign/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-27 13:30",
-      "summary": "Capitol, Christian Petersen, Getty Images,  Miikka Skaffari, Getty Images, Roadrunner, Photo by Josh Rangel on Unsplash"
-    },
-    {
-      "title": "Best Black Friday Kindle Deals",
-      "link": "https://consequence.net/2026/11/best-black-friday-kindle-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 13:20",
-      "summary": "Save up to 41%, with the Kindle Colorsoft and Kindle Colorsoft Kids discounted to record low prices.\nBest Black Friday Kindle Deals\nEddie Fu"
-    },
-    {
-      "title": "Black Friday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month",
-      "link": "https://consequence.net/2026/11/best-black-friday-streaming-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-27 12:49",
-      "summary": "In addition, Paramount+ and Peacock start at $2.99/month.\nBlack Friday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month\nEddie Fu"
     }
   ],
-  "last_updated": "2026-11-28T22:44:13.225014"
+  "last_updated": "2026-11-29T23:03:34.643408"
 }

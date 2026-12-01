@@ -366,7 +366,7 @@
       "release_date": "2026-11-09",
       "image": "https://i.scdn.co/image/ab67616d0000b273729571043c62d29261ad4021",
       "spotify_url": "https://open.spotify.com/album/1q73FMDsJHKNUYfacnKmPP",
-      "apple_music_url": "https://music.apple.com/us/search?term=Creep%20Kyle%20Richh",
+      "apple_music_url": "https://music.apple.com/us/album/creep-single/6832649102?uo=4",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -386,7 +386,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273c965434565e419d6d8f7ef3a",
       "spotify_url": "https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP",
-      "apple_music_url": "https://music.apple.com/us/search?term=FRESH%20Lil%20Baby",
+      "apple_music_url": "https://music.apple.com/us/album/fresh/6836040643?uo=4",
       "total_tracks": 17,
       "album_type": "album"
     },
@@ -406,7 +406,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273cd8cf79f94a1c12a26c64ac6",
       "spotify_url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd",
-      "apple_music_url": "https://music.apple.com/us/search?term=Ya%20Hit%20Future",
+      "apple_music_url": "https://music.apple.com/us/album/ya-hit-feat-drake-travis-scott-loe-shimmy-single/6831872688?uo=4",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -486,7 +486,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273fe7d4a2330cde741ffcfe3f9",
       "spotify_url": "https://open.spotify.com/album/58X6r78Vbiy8zUzGZ1nCUN",
-      "apple_music_url": "https://music.apple.com/us/album/you-make-me-feat-the-fire-choir-single/6830348862?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=You%20Make%20Me%20Fivio%20Foreign",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -601,16 +601,6 @@
       "album_type": "album"
     },
     {
-      "name": "Omert\u00e0 (with The Underachievers)",
-      "artists": "Meechy Darko, 2DEAD BOYZ, The Underachievers, Flatbush Zombies",
-      "release_date": "2026-10-30",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738f2ded87c4d0b4fecf92d848",
-      "spotify_url": "https://open.spotify.com/album/3kJjgMuJ2NYfT5Df5ngV2r",
-      "apple_music_url": "https://music.apple.com/us/search?term=Omert%C3%A0%20%28with%20The%20Underachievers%29%20Meechy%20Darko",
-      "total_tracks": 2,
-      "album_type": "single"
-    },
-    {
       "name": "COSITA",
       "artists": "Daddy Yankee, Cardi B",
       "release_date": "2026-10-30",
@@ -618,6 +608,16 @@
       "spotify_url": "https://open.spotify.com/album/4Vjz8h1mL6g09olXnuAl7r",
       "apple_music_url": "https://music.apple.com/us/search?term=COSITA%20Daddy%20Yankee",
       "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Omert\u00e0 (with The Underachievers)",
+      "artists": "Meechy Darko, 2DEAD BOYZ, The Underachievers, Flatbush Zombies",
+      "release_date": "2026-10-30",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f2ded87c4d0b4fecf92d848",
+      "spotify_url": "https://open.spotify.com/album/3kJjgMuJ2NYfT5Df5ngV2r",
+      "apple_music_url": "https://music.apple.com/us/search?term=Omert%C3%A0%20%28with%20The%20Underachievers%29%20Meechy%20Darko",
+      "total_tracks": 2,
       "album_type": "single"
     },
     {
@@ -921,16 +921,6 @@
       "album_type": "single"
     },
     {
-      "name": "Ever Since U Left Me (UK Remix)",
-      "artists": "French Montana, Max B, Skepta, D-Block Europe",
-      "release_date": "2026-10-09",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f4309d736648df852998aae3",
-      "spotify_url": "https://open.spotify.com/album/47iPizzGjyu09MpJvKu8wh",
-      "apple_music_url": "https://music.apple.com/us/search?term=Ever%20Since%20U%20Left%20Me%20%28UK%20Remix%29%20French%20Montana",
-      "total_tracks": 2,
-      "album_type": "single"
-    },
-    {
       "name": "Still Standing",
       "artists": "Polo G",
       "release_date": "2026-10-09",
@@ -1019,96 +1009,6 @@
       "apple_music_url": "https://music.apple.com/us/search?term=QR%C3%96MELIFE%20%28Extended%20Version%29%20Quavo",
       "total_tracks": 16,
       "album_type": "album"
-    },
-    {
-      "name": "HABIBTI (FOMO)",
-      "artists": "Drake",
-      "release_date": "2026-10-02",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
-      "spotify_url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI",
-      "apple_music_url": "https://music.apple.com/us/album/habibti-fomo/6818059268?uo=4",
-      "total_tracks": 15,
-      "album_type": "album"
-    },
-    {
-      "name": "QR\u00d6MELIFE",
-      "artists": "Quavo",
-      "release_date": "2026-10-02",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739123c8e39e04e529d2013df9",
-      "spotify_url": "https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT",
-      "apple_music_url": "https://music.apple.com/us/album/qr%C3%B6melife/6817200688?uo=4",
-      "total_tracks": 14,
-      "album_type": "album"
-    },
-    {
-      "name": "The Divine Feminine (10th Anniversary)",
-      "artists": "Mac Miller",
-      "release_date": "2026-10-02",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d33230b460a3e5dcdedd6258",
-      "spotify_url": "https://open.spotify.com/album/1tH421ZieEz6IZ4WVD5OBI",
-      "apple_music_url": "https://music.apple.com/us/search?term=The%20Divine%20Feminine%20%2810th%20Anniversary%29%20Mac%20Miller",
-      "total_tracks": 13,
-      "album_type": "album"
-    },
-    {
-      "name": "DANGER DANGER (feat. Skepta)",
-      "artists": "Dom Dolla, Solomun, Skepta",
-      "release_date": "2026-10-02",
-      "image": "https://i.scdn.co/image/ab67616d0000b273512dbdbda5656b429bb8d764",
-      "spotify_url": "https://open.spotify.com/album/5frqtNLrJTwv3Yi1IOaloO",
-      "apple_music_url": "https://music.apple.com/us/search?term=DANGER%20DANGER%20Dom%20Dolla",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "God Body",
-      "artists": "Mathematics, Method Man, AZ, Wu-Tang Clan",
-      "release_date": "2026-10-02",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f0ee3aa6f2fe7b932e219a62",
-      "spotify_url": "https://open.spotify.com/album/4I9PLFVCsL7NgznafpWhD3",
-      "apple_music_url": "https://music.apple.com/us/search?term=God%20Body%20Mathematics",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "World's Greatest!",
-      "artists": "Lil Nas X",
-      "release_date": "2026-10-01",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736dd8796cb3679838cc66c1b0",
-      "spotify_url": "https://open.spotify.com/album/4cEt3Sgt7LFAet0bAJ7W6A",
-      "apple_music_url": "https://music.apple.com/us/search?term=World%27s%20Greatest%21%20Lil%20Nas%20X",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "Ball My Love (feat. Lil Baby)",
-      "artists": "Quavo, Lil Baby",
-      "release_date": "2026-10-01",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fd3aaa49eb54c71569a46d72",
-      "spotify_url": "https://open.spotify.com/album/7B5giyFNTfx6gaBxTEitH5",
-      "apple_music_url": "https://music.apple.com/us/search?term=Ball%20My%20Love%20Quavo",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "Away (feat. Offset)",
-      "artists": "Quavo, Offset",
-      "release_date": "2026-10-01",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735dbfc62c2968e57f473328bb",
-      "spotify_url": "https://open.spotify.com/album/1RaXucTiEY2unJ6m0BigSp",
-      "apple_music_url": "https://music.apple.com/us/search?term=Away%20Quavo",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "House Music (feat. Justin Timberlake)",
-      "artists": "Quavo, Justin Timberlake",
-      "release_date": "2026-10-01",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b6deda3ac14bda10aa219acc",
-      "spotify_url": "https://open.spotify.com/album/3RCFtDcQjWusmvFTYAfRlU",
-      "apple_music_url": "https://music.apple.com/us/search?term=House%20Music%20Quavo",
-      "total_tracks": 1,
-      "album_type": "single"
     }
   ],
   "rock": [
@@ -1135,405 +1035,405 @@
   ],
   "news": [
     {
-      "title": "\u2018GTA VI\u2019 Is Officially the Biggest Video Game Soundtrack Ever",
-      "link": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-29 21:43",
-      "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart"
-    },
-    {
-      "title": "Woman Hospitalized After Falling From Balcony at Harry Styles\u2019 Melbourne Concert",
-      "link": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-29 20:46",
-      "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium"
-    },
-    {
-      "title": "\u2018Grand Theft Auto VI: The Album\u2019 Becomes First Game Soundtrack to Hit No. 1 on Billboard\u00a0200",
-      "link": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+      "title": "Jamie Miller Overcomes Dodgy Mic Moment For Slick \u2018Babydoll\u2019 Performance on \u2018The Voice\u2019:\u00a0Watch",
+      "link": "https://www.billboard.com/culture/tv-film/jamie-miller-babydoll-performance-the-voice-watch-1236391600/",
       "source": "Billboard",
       "category": "general",
-      "published": "2026-11-29 20:35",
-      "summary": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10."
+      "published": "2026-12-01 07:21",
+      "summary": "The Welsh singer opened TikTok Night, which saw the top eight compete for six spots."
     },
     {
-      "title": "Mastodon\u2019s Brann Dailor Shares Health Update After Heart Surgery: \u2018Get Your Ticker\u00a0Checked\u2019",
-      "link": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+      "title": "Olivia Dean Cleans Up on Apple Music\u2019s 2026 Year-End Chart For\u00a0Australia",
+      "link": "https://www.billboard.com/music/chart-beat/olivia-dean-apple-music-2026-year-end-chart-australia-1236391594/",
       "source": "Billboard",
       "category": "general",
-      "published": "2026-11-29 19:57",
-      "summary": "The 51-year-old drummer said doctors recently found an aneurysm near his heart."
+      "published": "2026-12-01 05:20",
+      "summary": "It\u2019s official: Olivia Dean crushed it in Australia this year. The British pop star takes top spot on Apple Music\u2019s year-end chart for the land down under with \u201cMan I Need,\u201d and scoops three of the top..."
     },
     {
-      "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at\u00a0Concert",
-      "link": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+      "title": "Richard Drummie, Co-Founder of \u201880s British Pop Group Go West, Dies at\u00a067",
+      "link": "https://www.billboard.com/music/music-news/richard-drummie-go-west-obit-1236391574/",
       "source": "Billboard",
       "category": "general",
-      "published": "2026-11-29 18:45",
-      "summary": "The incident occurred during the pop superstar\u2019s Melbourne show on Nov. 28."
+      "published": "2026-12-01 04:21",
+      "summary": "Go West won a Brit Award for best British newcomer and enjoyed a top 10 on the Billboard Hot 100 with \"King Of Wishful Thinking.\""
     },
     {
-      "title": "My Favorite Pocket E-Readers Are Down to $55 for Cyber Monday",
-      "link": "https://consequence.net/2026/11/black-friday-pocket-e-reader-deals-xteink-x3-x4-classic/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 18:05",
-      "summary": "The X3 and X4 Classic are discounted to a starting price of $54.87. \nMy Favorite Pocket E-Readers Are Down to $55 for Cyber Monday\nEddie Fu"
-    },
-    {
-      "title": "Skipping GTA 6? Save Up to 59% on Other Top PS5 Games for Cyber Monday",
-      "link": "https://consequence.net/2026/11/best-black-friday-ps5-game-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 17:58",
-      "summary": "The sale, which features hits for under $30, also includes Marvel's Wolverine and Ghost of Y\u014dtei.\nSkipping GTA 6? Save Up to 59% on Other Top PS5 Games for Cyber Monday\nEddie Fu"
-    },
-    {
-      "title": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
-      "link": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/",
+      "title": "Jon Landau Remembers U2\u2019s\u00a0Manager Paul McGuinness: \u2018We Should Have Put Him in the Hall of Fame\u2019",
+      "link": "https://www.rollingstone.com/music/music-news/u2-manager-paul-mcguinness-jon-landau-tribute-1235666659/",
       "source": "Rolling Stone",
       "category": "general",
-      "published": "2026-11-29 17:50",
-      "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm"
+      "published": "2026-12-01 03:21",
+      "summary": "Bruce Springsteen\u00a0manager paid tribute to McGuinness,\u00a0who died at age 75 on Monday"
     },
     {
-      "title": "The Criterion Collection Is 50% Off on Amazon for Cyber Monday",
-      "link": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/",
+      "title": "Molly Santana - Black Punk ALBUM REVIEW",
+      "link": "https://www.youtube.com/watch?v=eodqBzuS_HI",
+      "source": "The Needle Drop",
+      "category": "general",
+      "published": "2026-12-01 02:57",
+      "summary": "Listen: https://www.youtube.com/watch?v=yCzWP58dqTc\n\nAs far as 2026 rage releases go, Black Punk is actually not that bad.\n\nMore rap reviews: https://www.youtube.com/playlist?list=PLP4CSgl7K7ormBIO138..."
+    },
+    {
+      "title": "Travis Scott Captures Sweet Moment Styling Daughter Stormi's Hair",
+      "link": "https://www.xxlmag.com/travis-scott-helps-daughter-stormi-style-hair/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-12-01 02:12",
+      "summary": "Dimitrios Kambouris/Phillip Faraone/Getty Images (2)"
+    },
+    {
+      "title": "Bonnie Raitt Announces 2027 \u201cThe Tide Will Rise\u201d Tour With Bruce Hornsby",
+      "link": "https://consequence.net/2026/11/bonnie-raitt-2027-the-tide-will-rise-tour/",
       "source": "Consequence",
       "category": "general",
-      "published": "2026-11-29 17:45",
-      "summary": "The holiday sale includes KPop Demon Hunters, David Lynch's Lost Highway\u00a0and\u00a0Mulholland Drive, and a complete Kubrick set.\nThe Criterion Collection Is 50% Off on Amazon for Cyber Monday\nEddie Fu"
+      "published": "2026-12-01 01:35",
+      "summary": "The blues guitarist hits stages with her frequent collaborator in New York, Boston, Philadelphia, and more.\nBonnie Raitt Announces 2027 &#8220;The Tide Will Rise&#8221; Tour With Bruce Hornsby\nTravis ..."
     },
     {
-      "title": "Best Cyber Monday Kindle Deals 2026: Save Up to 41%",
-      "link": "https://consequence.net/2026/11/best-black-friday-kindle-deals-2026/",
-      "source": "Consequence",
+      "title": "Music industry celebrates as UK government accelerates ban on ticket touts: \u201cA real win for music fans everywhere\u201d",
+      "link": "https://www.nme.com/news/music/uk-ticket-tout-ban-brought-forward-andy-burnham-2027-industry-reaction-3977335",
+      "source": "NME",
       "category": "general",
-      "published": "2026-11-29 17:33",
-      "summary": "The Kindle Colorsoft is discounted to a record low price.\nBest Cyber Monday Kindle Deals 2026: Save Up to 41%\nEddie Fu"
+      "published": "2026-12-01 01:11",
+      "summary": "\n\"Right now touts hoover up tickets in seconds and sell them back to fans at eye-watering prices, and it's ordinary people who lose out,\" said Prime Minister Andy Burnham. \"That's not right, so we're ..."
     },
     {
-      "title": "Kelly Osbourne Issues First Comment on Split With Sid Wilson",
-      "link": "https://loudwire.com/kelly-osbourne-first-comment-sid-wilson-split/",
+      "title": "\u2018Avengers: Doomsday\u2019 Appears to Have an MF DOOM Easter\u00a0Egg",
+      "link": "https://www.billboard.com/culture/tv-film/avengers-doomsday-mf-doom-easter-egg-1236391441/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-01 00:51",
+      "summary": "Some fans believe Marvel is paying tribute to the late rapper's son, who died at just 14 years old in 2017."
+    },
+    {
+      "title": "Inside Fuerza Regida\u2019s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
+      "link": "https://www.rollingstone.com/music/music-news/fuerza-regida-legal-war-rancho-humilde-jop-sony-1235666240/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-12-01 00:41",
+      "summary": "The band scored a major court victory when a judge ruled its members were no longer bound by their personal-services contract, but label Rancho Humilde vowed to appeal"
+    },
+    {
+      "title": "Big Moochie Grape Arrested on His Birthday for 2016 Drug Case",
+      "link": "https://www.xxlmag.com/big-moochie-grape-arrested-birthday-2016-drug-case/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-12-01 00:34",
+      "summary": "4 Shooters Only/YouTube/Shelby County Sheriff's Office"
+    },
+    {
+      "title": "U.K. Government Is Fast-Tracking Ticket Tout Ban to \u2018Put Fans\u00a0First\u2019",
+      "link": "https://www.billboard.com/pro/uk-government-ticket-tour-ban/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-01 00:00",
+      "summary": "Ed Sheeran, Dua Lipa and Sam Fender have all backed the law."
+    },
+    {
+      "title": "Anuel AA, Kali Uchis, Ozuna & More: The 10 Best Moments of Mexico City\u2019s 2026 Coca-Cola Flow Fest,\u00a0Ranked",
+      "link": "https://www.billboard.com/lists/anuel-aa-kali-uchis-mexico-2026-coca-cola-flow-fest-ranked/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-30 23:31",
+      "summary": "Grupo Frontera &#38; Tito Double P brought a Mexican touch to the big *perreo* party, which took place over the weekend despite the cold, rainy weather."
+    },
+    {
+      "title": "2Pac Threatens Mobb Deep in Explicit 1996 \u2018Tupac Tapes With Angie Martinez\u2019 Interview: \u2018Come for\u00a0It\u2019",
+      "link": "https://www.billboard.com/culture/tv-film/2pac-threatens-mobb-deep-tupac-tapes-angie-martinez-1236391176/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-30 23:28",
+      "summary": "The late rapper talked about his issues with the Queens duo on the second episode of Martinez's four-part series."
+    },
+    {
+      "title": "The Opener: Lambb\u2019s maximalist dance music will make you move",
+      "link": "https://www.thefader.com/2026/11/30/the-opener-lambb-theres-someone-yard-ep-dance",
+      "source": "The FADER",
+      "category": "hiphop",
+      "published": "2026-11-30 23:16",
+      "summary": "Her latest EP There\u2019s Someone In the Yard presents the Venice Beach singer as an electro-popstar in the making."
+    },
+    {
+      "title": "Britney Spears Says She \u2018Will Never Be With Another Man Again\u2019: \u2018Men Have Always Been My\u00a0Weakness\u2019",
+      "link": "https://www.billboard.com/music/pop/britney-spears-single-men-relationship-1236391237/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-30 22:56",
+      "summary": "The pop icon reflected on her dating life during a holiday weekend trip to New York City."
+    },
+    {
+      "title": "Ella Langley, Drake & Taylor Swift Score Year\u2019s Top Songs on 2026 Apple Music\u00a0Replay",
+      "link": "https://www.billboard.com/music/music-news/apple-music-replay-2026-drake-ella-langley-1236391360/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-30 22:52",
+      "summary": "Drizzy was also crowned the most-streamed artist on the platform for the second year in a row."
+    },
+    {
+      "title": "Ella Langley Makes Hot Country Songs History as \u2018Choosin\u2019 Texas\u2019 Breaks All-Time No. 1 Weeks\u00a0Record",
+      "link": "https://www.billboard.com/music/chart-beat/ella-langley-breaks-all-time-hot-country-songs-record-1236391365/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-11-30 22:30",
+      "summary": "The hit claims a 51st week on top, surpassing Bebe Rexha &#38; Florida Georgia Line\u2019s \u201cMeant To Be.\u201d"
+    },
+    {
+      "title": "Ariana Grande to drop the eternal sunshine tour live album",
+      "link": "https://www.thefader.com/2026/11/30/ariana-grande-eternal-sunshine-tour-live-album-film-announce",
+      "source": "The FADER",
+      "category": "hiphop",
+      "published": "2026-11-30 22:22",
+      "summary": "The new live recording arrives December 12 alongside a documentary and concert film streaming on Peacock."
+    },
+    {
+      "title": "\u2018Grand Theft Auto 6\u2019 Album Just Achieved First on Billboard Chart",
+      "link": "https://loudwire.com/grand-theft-auto-6-album-billboard-chart-first/",
       "source": "Loudwire",
       "category": "rock",
-      "published": "2026-11-29 17:20",
-      "summary": "Amy Sussman, Getty Images / Jesse Grant, Getty Images"
+      "published": "2026-11-30 22:06",
+      "summary": "\u2117 2026 Atlantic Recording Corporation and Take-Two Interactive Software, Inc."
     },
     {
-      "title": "Cyber Monday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month",
-      "link": "https://consequence.net/2026/11/best-black-friday-streaming-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 17:14",
-      "summary": "In addition, Paramount+ and Peacock start at $2.99/month.\nCyber Monday Streaming Deals: HBO Max, Disney+/Hulu Bundle, Apple TV Starting at $4.99/Month\nEddie Fu"
+      "title": "Prodigy's Daughter Vows She Will Fight to Protect His Legacy",
+      "link": "https://www.xxlmag.com/prodigy-daughter-fight-protect-legacy/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 21:58",
+      "summary": "Mike Lawrie/Getty Images/Santana Fox/YouTube"
     },
     {
-      "title": "Best Cyber Monday Headphone Deals 2026: Sony, Bose, and Beats",
-      "link": "https://consequence.net/2026/11/best-black-friday-headphone-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 16:31",
-      "summary": "Take advantage of great deals on the Bose QuietComfort (2nd Gen), Sony WH-1000XM6, and Beats Studio Pro.\nBest Cyber Monday Headphone Deals 2026: Sony, Bose, and Beats\nEddie Fu"
-    },
-    {
-      "title": "Best Cyber Monday AirPods Deals 2026: AirPods Pro 3 and AirPods Max 2 Hit Record Lows",
-      "link": "https://consequence.net/2026/11/best-black-friday-airpods-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 16:20",
-      "summary": "The best deals are all-time low prices on Apple AirPods Pro 3 and AirPods Max 2.\nBest Cyber Monday AirPods Deals 2026: AirPods Pro 3 and AirPods Max 2 Hit Record Lows\nEddie Fu"
-    },
-    {
-      "title": "Mike Love\u2019s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
-      "link": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
+      "title": "Al Jardine Pens Moving Tribute to Mike Love: \u2018So Long, Dear Brother\u2019",
+      "link": "https://www.rollingstone.com/music/music-news/al-jardine-tribute-mike-love-beach-boys-1235666419/",
       "source": "Rolling Stone",
       "category": "general",
-      "published": "2026-11-29 16:17",
-      "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed"
+      "published": "2026-11-30 21:31",
+      "summary": "\"Our love of the music was always more important than anything else,\" Jardine wrote, subtly acknowledging their acrimonious history"
     },
     {
-      "title": "Watch the University of Illinois Marching Band Cover Sufjan Stevens\u2019 \u201cChicago\u201d",
-      "link": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago/",
+      "title": "VOTE: Better Metallica Album - 'Death Magnetic' vs. 'Hardwired'",
+      "link": "https://loudwire.com/better-metallica-album-death-magnetic-vs-hardwired-to-self-destruct/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-11-30 21:18",
+      "summary": "\u2117 2008 Blackened Recordings, Blackened Recordings , Getty Images"
+    },
+    {
+      "title": "U2 pay tribute after death of former manager Paul McGuinness: \u201cWe owe him so much\u201d",
+      "link": "https://www.nme.com/news/music/u2-pay-tribute-after-death-of-former-manager-paul-mcguinness-we-owe-him-so-much-3977323",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-11-30 21:01",
+      "summary": "\n\"It\u2019s not even about our success. It\u2019s not something you can add or subtract. It\u2019s an incalculable loss\"\nThe post U2 pay tribute after death of former manager Paul McGuinness: &#8220;We owe him so mu..."
+    },
+    {
+      "title": "Rihanna Breaks Her Silence on Terrifying Shooting at Her Home",
+      "link": "https://www.xxlmag.com/rihanna-breaks-silence-home-shooting/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 20:45",
+      "summary": "NBC 6 South Florida/YouTube/ABC 7/YouTube"
+    },
+    {
+      "title": "Paul McGuinness, Longtime U2 Manager, Dead at 75",
+      "link": "https://consequence.net/2026/11/paul-mcguinness-u2-manager-obituary/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 20:41",
+      "summary": "\"We owe him so much... It\u2019s an incalculable loss,\" U2 shared in response.\nPaul McGuinness, Longtime U2 Manager, Dead at 75\nJonah Krueger"
+    },
+    {
+      "title": "Mike Love Died From Cardiac Arrest, Rep Confirms",
+      "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-30 20:36",
+      "summary": "The Beach Boys' longtime lead singer, who played his last concert in October, was 85"
+    },
+    {
+      "title": "Paul McGuinness, U2\u2019s Longtime Manager, Dead at 75",
+      "link": "https://www.rollingstone.com/music/music-news/paul-mcguinness-u2-manager-dead-obituary-1235666216/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-30 20:31",
+      "summary": "McGuinness guided U2 for more than 30 years, starting in 1978 and overseeing their journey to becoming one of the biggest bands in the world"
+    },
+    {
+      "title": "Lil Uzi Vert Pays Tribute to 10-Year-Old Malayshia Alford",
+      "link": "https://www.xxlmag.com/lil-uzi-vert-malayshia-alford-tribute/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 20:20",
+      "summary": "Dimitrios Kambouris/Getty Images for Marc Jacobs/NBC 10 Philadelphia/YouTube"
+    },
+    {
+      "title": "Meek Mill Takes Shot at A$AP Rocky, Challenges Joe Budden",
+      "link": "https://www.xxlmag.com/meek-mill-disses-asap-rocky-challenges-joe-budden/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 20:11",
+      "summary": "Emilee Chinn/Noam Galai/Noam Galai/Getty Images (3)"
+    },
+    {
+      "title": "Molly Santana, Chuquimamani-Condori, and More: This Week\u2019s Pitchfork Selects Playlist",
+      "link": "https://pitchfork.com/story/molly-santana-chuquimamani-condori-and-more-this-weeks-pitchfork-selects-playlist/",
       "source": "Pitchfork",
       "category": "general",
-      "published": "2026-11-29 15:41",
-      "summary": "A rescheduled Macy\u2019s Thanksgiving Day Parade couldn\u2019t stop the Marching Illini from feeling the Illinoise"
+      "published": "2026-11-30 20:00",
+      "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat"
     },
     {
-      "title": "Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery",
-      "link": "https://consequence.net/2026/11/brann-dailor-mastodon-heart-surgery/",
+      "title": "Dave Chappelle Defends Charlie Kirk Joke, Says Leakers are \u201cReal Enemy of Free Speech\u201d",
+      "link": "https://consequence.net/2026/11/dave-chappelle-defends-charlie-kirk-joke-says-leakers-are-real-enemy-of-free-speech/",
       "source": "Consequence",
       "category": "general",
-      "published": "2026-11-29 15:41",
-      "summary": "Dailor's cardiologist discovered a potentially deadly aortic aneurysm during a recent routine checkup. \nMastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery\nAlex Young"
+      "published": "2026-11-30 19:37",
+      "summary": "\"I think it remains to be seen what I said,\" Chappelle retorted when asked about the controversial joke.\nDave Chappelle Defends Charlie Kirk Joke, Says Leakers are &#8220;Real Enemy of Free Speech&#82..."
     },
     {
-      "title": "Katseye Postpone Mexico City Show Due to Illness",
-      "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
+      "title": "Roger Waters Says Plans to Bring The Wall to Sphere Were Nixed by \u201cZionist\u201d Irving Azoff",
+      "link": "https://consequence.net/2026/11/roger-waters-the-wall-sphere-nixed/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 19:16",
+      "summary": "The former Pink Floyd singer-bassist insists plans were in place to bring 80 performances of The Wall to the Las Vegas venue.\nRoger Waters Says Plans to Bring The Wall to Sphere Were Nixed by &#8220;Z..."
+    },
+    {
+      "title": "Fraggle Rock: A Holiday Gift\u2019s Gobo, Wembley, and John Tartaglia Save Christmas and Finally Meet Doc: Podcast",
+      "link": "https://consequence.net/2026/11/fraggle-rock-a-holiday-gift-gobo-wembley/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 19:13",
+      "summary": "Gobo and Wembley get into the holiday spirit, while the man helping guide Fraggle Rock into its next chapter talks about opening the door between two worlds.\nFraggle Rock: A Holiday Gift&#8217;s Gobo,..."
+    },
+    {
+      "title": "Mike Love\u2019s Cause of Death Due to Cardiac Arrest",
+      "link": "https://consequence.net/2026/11/mike-loves-cause-of-death-due-to-cardiac-arrest/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 18:20",
+      "summary": "The Beach Boys' co-founding member died of cardiac arrest.\nMike Love&#8217;s Cause of Death Due to Cardiac Arrest\nAlex Young"
+    },
+    {
+      "title": "Mining Metal: Architect of Seth, Assumption, Calvary, Daemogog, Disembody, Ergot, Golgothan Remains, Pharoah Overlord, Veins Like Vines",
+      "link": "https://consequence.net/2026/11/mining-metal-november-2026/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 18:00",
+      "summary": "Highlighting standout underground metal releases each month.\nMining Metal: Architect of Seth, Assumption, Calvary, Daemogog, Disembody, Ergot, Golgothan Remains, Pharoah Overlord, Veins Like Vines\nLan..."
+    },
+    {
+      "title": "Chrisean Rock Claims She\u2019s Pregnant Again by Blueface, He Denies",
+      "link": "https://www.xxlmag.com/chrisean-rock-pregnant-blueface-denies-child-his/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 17:51",
+      "summary": "Chrisean/Kick/JC Olivera/Getty Images"
+    },
+    {
+      "title": "LEGO\u2019s Cyber Monday Sale Will Let You Build the Best Christmas Decorations for Up to 30% Off",
+      "link": "https://consequence.net/2026/11/lego-cyber-monday-christmas-decorations/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-11-30 17:50",
+      "summary": "Buddy the Elf, Up-Scaled Santa and Mrs. Claus, and even the Gingerbread AT-AT Walker are all on sale today only.\nLEGO&#8217;s Cyber Monday Sale Will Let You Build the Best Christmas Decorations for Up..."
+    },
+    {
+      "title": "What\u2019s Going on With Katseye?",
+      "link": "https://www.rollingstone.com/music/music-news/katseye-whats-going-on-1235656274/",
       "source": "Rolling Stone",
       "category": "general",
-      "published": "2026-11-29 15:41",
-      "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement"
+      "published": "2026-11-30 17:50",
+      "summary": "Katseye started the year off strong, but the past few months have been marred with hiccups"
     },
     {
-      "title": "Why Kelly Osbourne Says She Has Ozzy's 'Demons' + 'Blessings'",
-      "link": "https://loudwire.com/kelly-osbourne-ozzy-demons-blessings/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-29 15:28",
-      "summary": "Jeff Spicer, Getty Images / Dia Dipasupil, Getty Images"
-    },
-    {
-      "title": "Beats Headphones Are Up to 50% Off for Cyber Monday",
-      "link": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 15:20",
-      "summary": "The Beats Studio Pro and Beats Solo 4 are both available for half price.\nBeats Headphones Are Up to 50% Off for Cyber Monday\nEddie Fu"
-    },
-    {
-      "title": "Best Cyber Monday 2026 iPad Deals on Amazon",
-      "link": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 15:11",
-      "summary": "The best deals are on the base iPad, iPad Air, iPad mini, and 11-inch iPad Pro.\nBest Cyber Monday 2026 iPad Deals on Amazon\nEddie Fu"
-    },
-    {
-      "title": "Best Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
-      "link": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 15:07",
-      "summary": "Check out all-time low discounts on portable Bose and JBL models.\nBest Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats\nEddie Fu"
-    },
-    {
-      "title": "The Apple Watch Series 12 Is $100 Off for Cyber Monday",
-      "link": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-11-29 15:02",
-      "summary": "The new flagship features faster Siri AI alongside more frequent and accurate measurement of health metrics.\nThe Apple Watch Series 12 Is $100 Off for Cyber Monday\nEddie Fu"
-    },
-    {
-      "title": "Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
-      "link": "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-29 11:40",
-      "summary": "\nSix public figures have each selected 10 objects to celebrate the opening of the museum\u2019s new home in Smithfield\nThe post Damon Albarn and Ian McKellen among stars for free audio tours of must-see ob..."
-    },
-    {
-      "title": "Metallica may start writing new music \u201cpretty soon\u201d, teases Robert Trujillo: \u201cIt feels right\u201d",
-      "link": "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-29 10:36",
-      "summary": "\nThe bassist has revealed that he, Kirk Hammett and James Hetfield have already been developing ideas\nThe post Metallica may start writing new music \u201cpretty soon\u201d, teases Robert Trujillo: \u201cIt feels ri..."
-    },
-    {
-      "title": "Jamie Miller\u2019s \u2018Babydoll\u2019 is Longest-Running U.K. No. 1 by a Welsh Act in 56\u00a0Years",
-      "link": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-29 10:36",
-      "summary": "The last Welsh act to achieve a six-week run came in 1971."
-    },
-    {
-      "title": "Take That Score 10th U.K. No. 1 Album With \u2018Dreamers\u2019 With Massive Opening\u00a0Week",
-      "link": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-29 10:36",
-      "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list."
-    },
-    {
-      "title": "Peter Hook & The Light announce 2027 UK tour playing Joy Division\u2019s \u2018Unknown Pleasures\u2019 and \u2018Closer\u2019 in full",
-      "link": "https://www.nme.com/news/music/peter-hook-the-light-announce-2027-uk-tour-playing-joy-divisions-unknown-pleasures-and-closer-in-full-3977208",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-29 09:33",
-      "summary": "\nThe announcement follows Joy Division and New Order's induction into the Rock And Roll Hall Of Fame earlier this month\nThe post Peter Hook &#038; The Light announce 2027 UK tour playing Joy Division&..."
-    },
-    {
-      "title": "The Beach Boys co-founder Mike Love dies aged 85: \u201cThe deeper the joy, the deeper the sorrow\u201d",
-      "link": "https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-29 08:34",
-      "summary": "\nThe singer co-wrote some of the band's biggest hits, including \u2018Good Vibrations\u2019, \u2018California Girls\u2019 and \u2018Kokomo\u2019\nThe post The Beach Boys co-founder Mike Love dies aged 85: &#8220;The deeper the joy,..."
-    },
-    {
-      "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
-      "link": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
+      "title": "Bill Kreutzmann Plays \u2018To Lay Me Down\u2019 at First Concert in Two Years",
+      "link": "https://www.rollingstone.com/music/music-news/bill-kreutzmann-gillian-welch-david-rawlings-perform-watch-1235666081/",
       "source": "Rolling Stone",
       "category": "general",
-      "published": "2026-11-29 06:29",
-      "summary": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\""
+      "published": "2026-11-30 17:38",
+      "summary": "The Grateful Dead drummer collaborated with Gillian Welch and David Rawlings at his \u2018A Very Grateful Thanksgiving\u2019 event in Hawaii"
     },
     {
-      "title": "John Stamos, Carnie Wilson and More Remember Beach Boys\u2019 Mike\u00a0Love",
-      "link": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
-      "source": "Billboard",
+      "title": "Maynard James Keenan Inducted Into Mason County Sports Hall of Fame",
+      "link": "https://consequence.net/2026/11/maynard-james-keenan-mason-county-sports-hall-of-fame/",
+      "source": "Consequence",
       "category": "general",
-      "published": "2026-11-29 05:44",
-      "summary": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85."
+      "published": "2026-11-30 17:35",
+      "summary": "His induction comes as part in the 1979 Mason County Central wrestling team coached by his father Mike Keenan.\nMaynard James Keenan Inducted Into Mason County Sports Hall of Fame\nLangdon Hickman"
     },
     {
-      "title": "John Stamos Mourns Bandmate Mike Love: \u2018Tonight, I\u2019ll Cry Myself to Sleep\u2019",
-      "link": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
-      "source": "Rolling Stone",
+      "title": "Ryan Gosling Is Definitely Doing Star Wars Shit in Star Wars: Starfighter Trailer: Watch",
+      "link": "https://consequence.net/2026/11/star-wars-starfighter-trailer-ryan-gosling/",
+      "source": "Consequence",
       "category": "general",
-      "published": "2026-11-29 05:24",
-      "summary": "\u201cIt\u2019s been a privilege to have loved someone enough to hurt this much,\u201d longtime Beach Boys special guest writes"
+      "published": "2026-11-30 17:15",
+      "summary": "Shawn Levy's new Star Wars film flies into theaters on May 28th, 2027.\nRyan Gosling Is Definitely Doing Star Wars Shit in Star Wars: Starfighter Trailer: Watch\nLiz Shannon Miller"
     },
     {
-      "title": "The Beach Boys\u2019 Mike Love Dies at 85",
-      "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+      "title": "Chuquimamani-Condori Shares New Song \u201cSartaya\u00f1a Salay\u201d",
+      "link": "https://pitchfork.com/story/chuquimamani-condori-shares-new-song-sartayana-salay/",
       "source": "Pitchfork",
       "category": "general",
-      "published": "2026-11-29 04:48",
-      "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades"
+      "published": "2026-11-30 17:10",
+      "summary": "A fresh offering from the Los Thuthanaka and DJ E mastermind"
     },
     {
-      "title": "Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85",
-      "link": "https://consequence.net/2026/11/mike-love-the-beach-boys-dead/",
+      "title": "Avenged Sevenfold Announce 2027 Latin American Tour Featuring Several Live Debuts",
+      "link": "https://consequence.net/2026/11/avenged-sevenfold-announce-2027-latin-america-tour/",
       "source": "Consequence",
       "category": "general",
-      "published": "2026-11-29 04:44",
-      "summary": "Despite controversy with bandmates, the singer and songwriter was an undeniable element in the group's success.\nMike Love, Beach Boys Singer and Co-Founding Member, Dead at 85\nTravis Bland"
+      "published": "2026-11-30 17:04",
+      "summary": "The five newly announced concerts complement the band's upcoming appearances at Est\u00e9reo Picnic and Tecate Pa'l Norte.\nAvenged Sevenfold Announce 2027 Latin American Tour Featuring Several Live Debuts\n..."
     },
     {
-      "title": "Mike Love, Beach Boys Singer & \u2018Good Vibrations\u2019 Co-Writer, Dies at\u00a085",
-      "link": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-29 04:36",
-      "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death."
-    },
-    {
-      "title": "Beach Boys Frontman Mike Love Dies at Age 85",
-      "link": "https://loudwire.com/beach-boys-mike-love-dies-85/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-29 04:23",
-      "summary": "Jeff Bottari, Getty Images"
-    },
-    {
-      "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-      "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-29 04:20",
-      "summary": "Musician helped define the group\u2019s sublime vocal mix and co-wrote many of its most enduring songs"
-    },
-    {
-      "title": "KATSEYE Postpones Mexico City Concert Due to\u00a0Illness",
-      "link": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-29 02:51",
-      "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion."
-    },
-    {
-      "title": "Riding Along With Devo at Macy\u2019s 100th Thanksgiving Day Parade",
-      "link": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-28 23:36",
-      "summary": "Mark Mothersbaugh and Gerald Casale look back on the band's early New York days, the enduring appeal of \u201cWhip It,\u201d and a holiday appearance they never expected"
-    },
-    {
-      "title": "Dolly Parton\u2019s Sister Reacts to \u2018Jolene\u2019 Duet From 2026 Soul Train\u00a0Awards",
-      "link": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 23:14",
-      "summary": "\"If you\u2019re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon."
-    },
-    {
-      "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday\u00a0Deal",
-      "link": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-11-28 22:51",
-      "summary": "Here's how to score a rare $50 discount on the newest Switch console."
-    },
-    {
-      "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
-      "link": "https://loudwire.com/suicide-silence-chris-garza-exits-band-mid-tour-statement/",
-      "source": "Loudwire",
-      "category": "rock",
-      "published": "2026-11-28 21:58",
-      "summary": "PHOTO CREDIT: Chris Michael Media, YouTube: Garza Podcast"
-    },
-    {
-      "title": "Devo Bring \u2018Whip It\u2019 to Thanksgiving Day Parade",
-      "link": "https://www.rollingstone.com/music/music-news/devo-whip-it-thanksgiving-day-parade-1235664212/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-11-28 17:44",
-      "summary": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade"
-    },
-    {
-      "title": "Janelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn\u2019t Host \u201cFree Palestine Tour\u201d",
-      "link": "https://consequence.net/2026/11/letter-supporting-macklemore/",
+      "title": "Founding Guitarist Chris Garza Exits Suicide Silence",
+      "link": "https://consequence.net/2026/11/founding-guitarist-chris-garza-exits-suicide-silence/",
       "source": "Consequence",
       "category": "general",
-      "published": "2026-11-28 17:28",
-      "summary": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more.\nJanelle Mon\u00e1e, Ms. Rachel, Kneecap, More Sign Letter t..."
+      "published": "2026-11-30 17:03",
+      "summary": "Garza was the sole remaining original member of the band and had spent 24 years with the deathcore pioneers.\nFounding Guitarist Chris Garza Exits Suicide Silence\nLangdon Hickman"
     },
     {
-      "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
-      "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
-      "source": "Consequence",
+      "title": "Ariana Grande Announces Eternal Sunshine Live Album",
+      "link": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album/",
+      "source": "Pitchfork",
       "category": "general",
-      "published": "2026-11-28 15:37",
-      "summary": "The R&#38;B singer goes face-to-face with an evil Sony Music executive in the outlandish web game.\nGinuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game\nTravis Bland"
+      "published": "2026-11-30 16:58",
+      "summary": "Plus, an accompanying concert film"
     },
     {
-      "title": "Morrissey writes to Queen Mary University to end \u201cgrotesque\u201d sepsis experiments on mice",
-      "link": "https://www.nme.com/news/music/morrissey-queen-mary-university-end-grotesque-sepsis-experiments-mice-3977196",
+      "title": "Havoc Responds to Tupac Shakur's Threat in The Tupac Tapes",
+      "link": "https://www.xxlmag.com/tupac-shakur-mobb-deep-threat-tupac-tapes/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-11-30 16:47",
+      "summary": "Ron Galella Collection/Shareif Ziyadat/Getty Images (2)"
+    },
+    {
+      "title": "Roger Waters Claims \u2018The Israel Lobby\u2019 Prevented Him From Playing 80 \u2018Wall\u2019 Shows at Sphere",
+      "link": "https://www.rollingstone.com/music/music-news/roger-waters-israel-lobby-wall-sphere-1235666036/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-11-30 16:26",
+      "summary": "In a new interview with The Times, Waters lashed out at David Gilmour and claimed that \u201cIrving Azoff, the well-known Zionist manager of the Eagles\u201d blocked his Sphere residency"
+    },
+    {
+      "title": "Fontaines D.C. cap off 2026 \u2018Dopamine Chamber\u2019 arena tour at The O2 in London",
+      "link": "https://www.nme.com/news/music/fontaines-d-c-london-o2-arena-photos-footage-setlist-3977308",
       "source": "NME",
       "category": "general",
-      "published": "2026-11-28 11:41",
-      "summary": "\nThe singer has offered to meet with the university\u2019s president alongside PETA scientists during his upcoming UK tour\nThe post Morrissey writes to Queen Mary University to end &#8220;grotesque&#8221; ..."
+      "published": "2026-11-30 16:14",
+      "summary": "\nSee photos, footage and more from the epic show \u2013 which also included a sing-along of 'Happy Birthday' to Grian Chatten's mum\nThe post Fontaines D.C. cap off 2026 &#8216;Dopamine Chamber&#8217; arena..."
     },
     {
-      "title": "Lost Daft Punk mix from 1997 discovered, restored and released: \u201cIt\u2019s nice to make people happy\u201d",
-      "link": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
+      "title": "The Pogues\u2019 icon Shane MacGowan remembered on third anniversary of death: \u201cA magnificent human being, with a heart that reached out to the lost\u201d",
+      "link": "https://www.nme.com/news/music/the-pogues-shane-macgowan-remembered-third-anniversary-of-death-a-magnificent-human-being-3977314",
       "source": "NME",
       "category": "general",
-      "published": "2026-11-28 10:38",
-      "summary": "\nThe hour-long vinyl mix was rescued from a damaged, mould-covered tape by a team of specialists in Bristol\nThe post Lost Daft Punk mix from 1997 discovered, restored and released: &#8220;It&#8217;s n..."
-    },
-    {
-      "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
-      "link": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-28 09:32",
-      "summary": "\nThe musician, who played with the Manchester punk band from 1992 to 2006, had been diagnosed with prostate cancer five years ago\nThe post Former Buzzcocks drummer Phil Barker dies aged 61 appeared fi..."
-    },
-    {
-      "title": "\u201cSmall group of organised criminals\u201d sought over Don Toliver show evacuation at Manchester\u2019s Co-op Live",
-      "link": "https://www.nme.com/news/music/small-group-organised-criminals-don-toliver-evacuation-manchesters-co-op-live-3977184",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-28 08:36",
-      "summary": "\nPolice are looking to contact more than 100 concertgoers and are investigating similar incidents at two of the rapper\u2019s European shows\nThe post &#8220;Small group of organised criminals&#8221; sought..."
-    },
-    {
-      "title": "Mastodon follow Grammy nomination and \u2018GTA 6\u2019 appearance with first UK and European tour in eight years",
-      "link": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-11-27 17:24",
-      "summary": "\nTickets are on sale now \nThe post Mastodon follow Grammy nomination and &#8216;GTA 6&#8217; appearance with first UK and European tour in eight years appeared first on NME."
+      "published": "2026-11-30 16:12",
+      "summary": "\n\u201cWords can sound so hollow, Shane\u2019s words never did and never will\u201d\nThe post The Pogues&#8217; icon Shane MacGowan remembered on third anniversary of death: &#8220;A magnificent human being, with a h..."
     }
   ],
-  "last_updated": "2026-11-29T23:03:34.643408"
+  "last_updated": "2026-12-01T07:33:58.771701"
 }

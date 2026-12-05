@@ -1,6 +1,46 @@
 {
   "hiphop": [
     {
+      "name": "Pop It",
+      "artists": "YG, Mike Sherm",
+      "release_date": "2026-12-04",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738532a49bf9b2c0135cdabcf7",
+      "spotify_url": "https://open.spotify.com/album/3q5r99K4cX1VeSbw5roOp8",
+      "apple_music_url": "https://music.apple.com/us/album/pop-it-single/6837369577?uo=4",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "iRRidescent",
+      "artists": "Smino",
+      "release_date": "2026-12-04",
+      "image": "https://i.scdn.co/image/ab67616d0000b27338d7d7d6fed199dfe3132b87",
+      "spotify_url": "https://open.spotify.com/album/2xBdSroJxE8gDqVtkiaN0C",
+      "apple_music_url": "https://music.apple.com/us/album/irridescent-single/6836766609?uo=4",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "'99 Gemini",
+      "artists": "GoldLink",
+      "release_date": "2026-12-04",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732b58419355029841f4dbbf8f",
+      "spotify_url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO",
+      "apple_music_url": "https://music.apple.com/us/album/99-gemini-single/6805086659?uo=4",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "TAHITIAN TREAT (with Rome Streetz & Smoke DZA)",
+      "artists": "2DEAD BOYZ, Rome Streetz, Smoke DZA, Flatbush Zombies",
+      "release_date": "2026-12-04",
+      "image": "https://i.scdn.co/image/ab67616d0000b273099273b2f3e978fe97747e26",
+      "spotify_url": "https://open.spotify.com/album/0zQ7dZljYP5OwOhyg73kr3",
+      "apple_music_url": "https://music.apple.com/us/search?term=TAHITIAN%20TREAT%20%28with%20Rome%20Streetz%20%26%20Smoke%20DZA%29%202DEAD%20BOYZ",
+      "total_tracks": 2,
+      "album_type": "single"
+    },
+    {
       "name": "Playaz Only Live Once",
       "artists": "2 Chainz",
       "release_date": "2026-12-04",
@@ -31,26 +71,6 @@
       "album_type": "album"
     },
     {
-      "name": "TAHITIAN TREAT (with Rome Streetz & Smoke DZA)",
-      "artists": "2DEAD BOYZ, Rome Streetz, Smoke DZA, Flatbush Zombies",
-      "release_date": "2026-12-04",
-      "image": "https://i.scdn.co/image/ab67616d0000b273099273b2f3e978fe97747e26",
-      "spotify_url": "https://open.spotify.com/album/0zQ7dZljYP5OwOhyg73kr3",
-      "apple_music_url": "https://music.apple.com/us/search?term=TAHITIAN%20TREAT%20%28with%20Rome%20Streetz%20%26%20Smoke%20DZA%29%202DEAD%20BOYZ",
-      "total_tracks": 2,
-      "album_type": "single"
-    },
-    {
-      "name": "'99 Gemini",
-      "artists": "GoldLink",
-      "release_date": "2026-12-04",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732b58419355029841f4dbbf8f",
-      "spotify_url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO",
-      "apple_music_url": "https://music.apple.com/us/album/99-gemini-single/6805086659?uo=4",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "FRESH (Deluxe)",
       "artists": "Lil Baby",
       "release_date": "2026-12-04",
@@ -71,26 +91,6 @@
       "album_type": "album"
     },
     {
-      "name": "I\u2019d Rather Be With You (Reimagined)",
-      "artists": "Bootsy Collins, Dionne Warwick, Saweetie",
-      "release_date": "2026-12-04",
-      "image": "https://i.scdn.co/image/ab67616d0000b273218d871767285993d2c7f7af",
-      "spotify_url": "https://open.spotify.com/album/7iaqnFpsAaz8jnxfHwyWEP",
-      "apple_music_url": "https://music.apple.com/us/album/id-rather-be-with-you-feat-bilal-durand-bernarr-sounds/6823412692?uo=4",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
-      "name": "iRRidescent",
-      "artists": "Smino",
-      "release_date": "2026-12-04",
-      "image": "https://i.scdn.co/image/ab67616d0000b27338d7d7d6fed199dfe3132b87",
-      "spotify_url": "https://open.spotify.com/album/2xBdSroJxE8gDqVtkiaN0C",
-      "apple_music_url": "https://music.apple.com/us/album/irridescent-single/6836766609?uo=4",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "Tiny Harris Presents: A Harris Family Christmas",
       "artists": "T.I., Tameka Tiny Harris, Xscape, Young Dro",
       "release_date": "2026-12-04",
@@ -99,16 +99,6 @@
       "apple_music_url": "https://music.apple.com/us/album/tiny-harris-presents-a-harris-family-christmas/6842184100?uo=4",
       "total_tracks": 10,
       "album_type": "album"
-    },
-    {
-      "name": "Pop It",
-      "artists": "YG, Mike Sherm",
-      "release_date": "2026-12-04",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738532a49bf9b2c0135cdabcf7",
-      "spotify_url": "https://open.spotify.com/album/3q5r99K4cX1VeSbw5roOp8",
-      "apple_music_url": "https://music.apple.com/us/album/pop-it-single/6837369577?uo=4",
-      "total_tracks": 1,
-      "album_type": "single"
     },
     {
       "name": "ABIKU",
@@ -131,12 +121,62 @@
       "album_type": "album"
     },
     {
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "release_date": "2026-12-03",
+      "image": "https://i.scdn.co/image/ab67616d0000b27379657c753059b2c3c9d223fb",
+      "spotify_url": "https://open.spotify.com/album/5EnUAG904GsJEGenRGq68B",
+      "apple_music_url": "https://music.apple.com/us/search?term=2%20MUCH%20%24%20Don%20Toliver",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Company Pt. 4 (feat. USHER)",
+      "artists": "Don Toliver, USHER",
+      "release_date": "2026-12-03",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eebf40da09e0e19cea489942",
+      "spotify_url": "https://open.spotify.com/album/23WhpwazK6X0MNfunIGzat",
+      "apple_music_url": "https://music.apple.com/us/search?term=Company%20Don%20Toliver",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Leave This Moment (feat. Malcolm Todd)",
+      "artists": "Don Toliver, Malcolm Todd",
+      "release_date": "2026-12-03",
+      "image": "https://i.scdn.co/image/ab67616d0000b273945a12d5e508f8a8573f168d",
+      "spotify_url": "https://open.spotify.com/album/5bhSh98wMsobvZ1dFngEPg",
+      "apple_music_url": "https://music.apple.com/us/album/leave-this-moment-single/6843385727?uo=4",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "MSG (feat. SZA)",
+      "artists": "Don Toliver, SZA",
+      "release_date": "2026-12-03",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730c823a63b889d9068a43db76",
+      "spotify_url": "https://open.spotify.com/album/6YnpmV2GlpzQFRqNrdfbXj",
+      "apple_music_url": "https://music.apple.com/us/search?term=MSG%20Don%20Toliver",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "SURREAL (feat. SAILORR)",
+      "artists": "Don Toliver, SAILORR",
+      "release_date": "2026-12-03",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731741d32eb370c56b0e7aa4e5",
+      "spotify_url": "https://open.spotify.com/album/6c0bH07ArL4RZQmB4F3yEf",
+      "apple_music_url": "https://music.apple.com/us/search?term=SURREAL%20Don%20Toliver",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
       "name": "FRESH",
       "artists": "Lil Baby",
       "release_date": "2026-12-03",
       "image": "https://i.scdn.co/image/ab67616d0000b273e0311f156938e7ed2d90a2f6",
       "spotify_url": "https://open.spotify.com/album/2VxqjaxpW4yQyaQkHb1qOA",
-      "apple_music_url": "https://music.apple.com/us/album/fresh/6836040643?uo=4",
+      "apple_music_url": "https://music.apple.com/us/album/fresh/6843111500?uo=4",
       "total_tracks": 21,
       "album_type": "album"
     },
@@ -556,7 +596,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273c965434565e419d6d8f7ef3a",
       "spotify_url": "https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP",
-      "apple_music_url": "https://music.apple.com/us/album/fresh/6836040643?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=FRESH%20Lil%20Baby",
       "total_tracks": 17,
       "album_type": "album"
     },
@@ -571,16 +611,6 @@
       "album_type": "album"
     },
     {
-      "name": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
-      "artists": "Future, Drake, Travis Scott, Loe Shimmy",
-      "release_date": "2026-11-06",
-      "image": "https://i.scdn.co/image/ab67616d0000b273cd8cf79f94a1c12a26c64ac6",
-      "spotify_url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd",
-      "apple_music_url": "https://music.apple.com/us/search?term=Ya%20Hit%20Future",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "Sweet Action II",
       "artists": "Jack Harlow",
       "release_date": "2026-11-06",
@@ -588,6 +618,16 @@
       "spotify_url": "https://open.spotify.com/album/37s3KcWi2HUuBOsfhRBXh4",
       "apple_music_url": "https://music.apple.com/us/search?term=Sweet%20Action%20II%20Jack%20Harlow",
       "total_tracks": 7,
+      "album_type": "single"
+    },
+    {
+      "name": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
+      "artists": "Future, Drake, Travis Scott, Loe Shimmy",
+      "release_date": "2026-11-06",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cd8cf79f94a1c12a26c64ac6",
+      "spotify_url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd",
+      "apple_music_url": "https://music.apple.com/us/search?term=Ya%20Hit%20Future",
+      "total_tracks": 1,
       "album_type": "single"
     },
     {
@@ -641,22 +681,22 @@
       "album_type": "single"
     },
     {
-      "name": "Tryna Get High",
-      "artists": "Tezzus, Trippie Redd",
-      "release_date": "2026-11-06",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735f28c947d1221b21ec4b805b",
-      "spotify_url": "https://open.spotify.com/album/0bokuJTfjGVt0PPXGYZUWL",
-      "apple_music_url": "https://music.apple.com/us/search?term=Tryna%20Get%20High%20Tezzus",
-      "total_tracks": 1,
-      "album_type": "single"
-    },
-    {
       "name": "You Make Me",
       "artists": "Fivio Foreign",
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b273fe7d4a2330cde741ffcfe3f9",
       "spotify_url": "https://open.spotify.com/album/58X6r78Vbiy8zUzGZ1nCUN",
       "apple_music_url": "https://music.apple.com/us/search?term=You%20Make%20Me%20Fivio%20Foreign",
+      "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Tryna Get High",
+      "artists": "Tezzus, Trippie Redd",
+      "release_date": "2026-11-06",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735f28c947d1221b21ec4b805b",
+      "spotify_url": "https://open.spotify.com/album/0bokuJTfjGVt0PPXGYZUWL",
+      "apple_music_url": "https://music.apple.com/us/search?term=Tryna%20Get%20High%20Tezzus",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -761,16 +801,6 @@
       "album_type": "album"
     },
     {
-      "name": "Omert\u00e0 (with The Underachievers)",
-      "artists": "Meechy Darko, 2DEAD BOYZ, The Underachievers, Flatbush Zombies",
-      "release_date": "2026-10-30",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738f2ded87c4d0b4fecf92d848",
-      "spotify_url": "https://open.spotify.com/album/3kJjgMuJ2NYfT5Df5ngV2r",
-      "apple_music_url": "https://music.apple.com/us/search?term=Omert%C3%A0%20%28with%20The%20Underachievers%29%20Meechy%20Darko",
-      "total_tracks": 2,
-      "album_type": "single"
-    },
-    {
       "name": "COSITA",
       "artists": "Daddy Yankee, Cardi B",
       "release_date": "2026-10-30",
@@ -778,6 +808,16 @@
       "spotify_url": "https://open.spotify.com/album/4Vjz8h1mL6g09olXnuAl7r",
       "apple_music_url": "https://music.apple.com/us/search?term=COSITA%20Daddy%20Yankee",
       "total_tracks": 1,
+      "album_type": "single"
+    },
+    {
+      "name": "Omert\u00e0 (with The Underachievers)",
+      "artists": "Meechy Darko, 2DEAD BOYZ, The Underachievers, Flatbush Zombies",
+      "release_date": "2026-10-30",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f2ded87c4d0b4fecf92d848",
+      "spotify_url": "https://open.spotify.com/album/3kJjgMuJ2NYfT5Df5ngV2r",
+      "apple_music_url": "https://music.apple.com/us/search?term=Omert%C3%A0%20%28with%20The%20Underachievers%29%20Meechy%20Darko",
+      "total_tracks": 2,
       "album_type": "single"
     },
     {
@@ -1149,16 +1189,6 @@
       "apple_music_url": "https://music.apple.com/us/search?term=NOAH%27S%20ARK%20DDG",
       "total_tracks": 1,
       "album_type": "single"
-    },
-    {
-      "name": "Mad Technology (feat. Method Man)",
-      "artists": "CZARFACE, Frankie Pulitzer, Method Man",
-      "release_date": "2026-10-06",
-      "image": "https://i.scdn.co/image/ab67616d0000b273823c21acea6a165f5c91b4ec",
-      "spotify_url": "https://open.spotify.com/album/0rmZPwEBwtuQLTz7T5LHud",
-      "apple_music_url": "https://music.apple.com/us/search?term=Mad%20Technology%20CZARFACE",
-      "total_tracks": 1,
-      "album_type": "single"
     }
   ],
   "rock": [
@@ -1168,7 +1198,7 @@
       "release_date": "2026-11-06",
       "image": "https://i.scdn.co/image/ab67616d0000b2734390fa1c239036381c49cf38",
       "spotify_url": "https://open.spotify.com/album/6WSkoIUYQBDDzcJiasf2Mk",
-      "apple_music_url": "https://music.apple.com/us/album/when-your-lonely-heart-breaks-single/6810386702?uo=4",
+      "apple_music_url": "https://music.apple.com/us/search?term=When%20Your%20Lonely%20Heart%20Breaks%20Kurt%20Vile",
       "total_tracks": 1,
       "album_type": "single"
     },
@@ -1185,6 +1215,174 @@
   ],
   "news": [
     {
+      "title": "Ninajirachi - I Love My Computer, All My Friends Are Inside It ALBUM REVIEW",
+      "link": "https://www.youtube.com/watch?v=o7iieQ7wZEo",
+      "source": "The Needle Drop",
+      "category": "general",
+      "published": "2026-12-05 22:18",
+      "summary": "Listen: https://ninajirachi.bandcamp.com/album/i-love-my-computer-all-my-friends-are-inside-it\n\nA well-earned and fun victory lap for Ninajirachi's breakthrough album.\n\nMore electronic reviews: https:..."
+    },
+    {
+      "title": "Inside Drake\u2019s Epic \u2018Fortnite\u2019 Concert: Captain X Reveal, Hit-Filled Setlist &\u00a0More",
+      "link": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 21:34",
+      "summary": "The rap superstar brought \u201cGod\u2019s Plan,\u201d \u201cHotline Bling\u201d and other hits to the game\u2019s Chapter 7 finale."
+    },
+    {
+      "title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: \u2018She\u2019s Such a\u00a0Spark\u2019",
+      "link": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 19:58",
+      "summary": "The pop superstar discussed how she chooses collaborators in an interview with Julia Roberts for THR."
+    },
+    {
+      "title": "Ariana Grande\u2019s \u2018Petal\u2019 Blooms Atop Pop Airplay\u00a0Chart",
+      "link": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 19:48",
+      "summary": "The pop superstar earns her 12th No. 1 at the format."
+    },
+    {
+      "title": "Judge Allows Kennedy Center to Begin Two-Year\u00a0Renovation",
+      "link": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 17:58",
+      "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition."
+    },
+    {
+      "title": "Paul McCartney: \u201cI Don\u2019t See the Point of Worrying\u201d About Death",
+      "link": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-12-05 17:18",
+      "summary": "Besides, the 84-year-old Beatle is going to live forever.\nPaul McCartney: &#8220;I Don&#8217;t See the Point of Worrying&#8221; About Death\nAlex Young"
+    },
+    {
+      "title": "How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for\u00a0Free",
+      "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 17:00",
+      "summary": "The SEC Championship kicks off Saturday at 1 p.m. PT/4 p.m. ET, with several streaming services offering free trials to watch Lil Jon\u2019s performance online."
+    },
+    {
+      "title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+      "link": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-12-05 16:34",
+      "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center"
+    },
+    {
+      "title": "Eladio Carri\u00f3n Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin\u00a0Music",
+      "link": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 15:00",
+      "summary": "Plus, Fuerza Regida revisits m\u00fasica mexicana classics and Maluma and Grupo Niche spark a salsa-fueled reunion."
+    },
+    {
+      "title": "Ronnie Wood calls Rolling Stones\u2019 live hiatus \u201cfrustrating\u201d as he hints at more shows",
+      "link": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-12-05 11:46",
+      "summary": "\n\"We'll wait until [Keith Richards is] feeling better\"\nThe post Ronnie Wood calls Rolling Stones&#8217; live hiatus &#8220;frustrating&#8221; as he hints at more shows appeared first on NME."
+    },
+    {
+      "title": "Watch R.E.M.\u2019s Michael Stipe and Peter Buck reunite to perform \u2018Swan Swan H\u2019 for first time in 21 years",
+      "link": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-12-05 10:17",
+      "summary": "\nThe former bandmates made an appearance in Athens, Georgia last night (Friday December 4)\nThe post Watch R.E.M.&#8217;s Michael Stipe and Peter Buck reunite to perform &#8216;Swan Swan H&#8217; for f..."
+    },
+    {
+      "title": "Watch Carly Rae Jepsen play viral \u2018Run Away With Me\u2019 mission on \u2018GTA 6\u2019",
+      "link": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837",
+      "source": "NME",
+      "category": "general",
+      "published": "2026-12-05 08:51",
+      "summary": "\n\"Gave it my best shot\"\nThe post Watch Carly Rae Jepsen play viral &#8216;Run Away With Me&#8217; mission on &#8216;GTA 6&#8217; appeared first on NME."
+    },
+    {
+      "title": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
+      "link": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-12-05 07:17",
+      "summary": "Paris previously accused the estate of mismanaging funds"
+    },
+    {
+      "title": "Gracie Abrams Credits Taylor Swift for \u2018Surprise Song\u2019\u00a0Idea",
+      "link": "https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 06:31",
+      "summary": "The singer-songwriter played fan favorite \u201c21\u201d as her first surprise song of the tour in Denver."
+    },
+    {
+      "title": "YouTube Demonetizes AI-Generated Music",
+      "link": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+      "source": "Consequence",
+      "category": "general",
+      "published": "2026-12-05 02:49",
+      "summary": "YouTube Music is cracking down on AI-generated music, excluding fully AI-generated tracks from subscription payouts and algorithmic recommendations.\nYouTube Demonetizes AI-Generated Music\nAlex Young"
+    },
+    {
+      "title": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+      "link": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+      "source": "Rolling Stone",
+      "category": "general",
+      "published": "2026-12-05 02:01",
+      "summary": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term"
+    },
+    {
+      "title": "Usher & Chris Brown\u2019s R&B Tour: All of the Surprise Guests So\u00a0Far",
+      "link": "https://www.billboard.com/lists/usher-chris-brown-rb-tour-guests/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 02:00",
+      "summary": "The North American trek kicked off in Denver on June 26."
+    },
+    {
+      "title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan\u00a0Interview",
+      "link": "https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 01:56",
+      "summary": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo."
+    },
+    {
+      "title": "In Canada: Billboard\u00a0Canada\u00a0Women in Music & 40 Under 40 Celebrations Draw Major Industry\u00a0Players",
+      "link": "https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
+      "source": "Billboard",
+      "category": "general",
+      "published": "2026-12-05 01:08",
+      "summary": "Also this week: A Finneas cover leads to a big streaming surge for Feist's \"My Moon My Man.\""
+    },
+    {
+      "title": "Suge Insists Tupac Tapes Would've Led to Biggie, Diddy Peace Talk",
+      "link": "https://www.xxlmag.com/suge-knight-biggie-diddy-peace-talk-tupac-tapes/",
+      "source": "XXL Mag",
+      "category": "hiphop",
+      "published": "2026-12-05 01:06",
+      "summary": "Frederick M. Brown/Getty Images/ The Notorious B.I.G./Tupac Shakur/YouTube (2)"
+    },
+    {
+      "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates",
+      "link": "https://loudwire.com/william-shatner-tour-dates-2027/",
+      "source": "Loudwire",
+      "category": "rock",
+      "published": "2026-12-05 00:39",
+      "summary": "Bennett Raglin, Getty Images"
+    },
+    {
       "title": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer\u2019s Death",
       "link": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
       "source": "Rolling Stone",
@@ -1193,44 +1391,12 @@
       "summary": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid"
     },
     {
-      "title": "Wilco Live at Chicago Theatre 2026: Here\u2019s Where to Watch the Winterlude Residency Live\u00a0Online",
-      "link": "https://www.billboard.com/culture/product-recommendations/wilco-chicago-theatre-concerts-nugs-livestream-watch-online-1236393791/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 23:00",
-      "summary": "The rock band is set to play two concerts live at Chicago Theatre \u2014\u00a0livestream shows at home."
-    },
-    {
       "title": "WORKOUT JAMS \ud83c\udfcb\ud83c\udffb\u200d\u2642\ufe0f",
       "link": "https://www.youtube.com/shorts/gdYxKLCq1HI",
       "source": "The Needle Drop",
       "category": "general",
       "published": "2026-12-04 22:54",
       "summary": "#music #workout #gym"
-    },
-    {
-      "title": "Your Favorite Music Fan\u2019s Holiday Gift Guide, From Morning to\u00a0Night",
-      "link": "https://www.billboard.com/culture/brand-studio/your-favorite-music-fans-holiday-gift-guide-2-2-1236396038/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 22:44",
-      "summary": "Some beautiful gifts that your loved one can use from morning to nigh"
-    },
-    {
-      "title": "\u2018BTS Lyrics Inside\u2019: The K-Pop Supergroup Breaks Down Its Biggest Songs in a Two-Book Deluxe Boxed\u00a0Set",
-      "link": "https://www.billboard.com/culture/product-recommendations/bts-lyrics-inside-book-buy-online-1236273038/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 22:39",
-      "summary": "Calling all ARMY! The Bangtan Boys' new collectible deluxe book set is available right now at Target."
-    },
-    {
-      "title": "Chart Rewind: In 2021, Zac Brown Band\u2019s \u2018Boat\u2019 Docked at No.\u00a01",
-      "link": "https://www.billboard.com/music/chart-beat/zac-brown-band-same-boat-chart-rewind-2021-1236396059/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 22:34",
-      "summary": "Informed by COVID-19 and political division, Country Airplay \u201cSame Boat\u201d called for American pride and tolerance."
     },
     {
       "title": "AP A-sides: 10 songs you need to hear",
@@ -1249,28 +1415,12 @@
       "summary": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday"
     },
     {
-      "title": "TV Show \u2018Cupertino\u2019 Claimed a Song Had 300,000 Daily Downloads. How Many Do Songs Really\u00a0Get?",
-      "link": "https://www.billboard.com/pro/cupertino-fact-check-ai-music-episode-download-streaming/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 22:03",
-      "summary": "For an episode that references how AI songs are stealing streams, Billboard breaks down fact from fiction."
-    },
-    {
       "title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
       "link": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
       "source": "Pitchfork",
       "category": "general",
       "published": "2026-12-04 21:34",
       "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album"
-    },
-    {
-      "title": "Dan + Shay\u2019s \u2018Say So\u2019 Tops Country Airplay Chart: \u2018If It Helps One Person, It Would Be the Greatest\u00a0Win\u2019",
-      "link": "https://www.billboard.com/music/chart-beat/dan-shays-say-so-tops-country-airplay-chart-1236395934/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 21:31",
-      "summary": "The duo dedicates its first No. 1 in five years to late mentor Ben Vaughn. Plus, Corey Kent earns his fourth top 10."
     },
     {
       "title": "Bladee surprise drops Sulfur Surfer 3Dlux with six new songs",
@@ -1281,22 +1431,6 @@
       "summary": "The new release is a deluxe edition of the Drain Gang CEO\u2019s May album Sulfur Surfer."
     },
     {
-      "title": "YFN Lucci Scores First No. 1 Rap Album With \u2018everything I said I am. / everything she said she\u00a0is\u2019",
-      "link": "https://www.billboard.com/music/chart-beat/yfn-lucci-everything-said-number-1-top-rap-albums-chart-1236393960/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 21:26",
-      "summary": "The Atlanta native sends four new tracks to the Hot R&#38;B/Hip-Hop Songs list."
-    },
-    {
-      "title": "After a Decade-Long Hiatus, BESTie Is Seizing on Viral Moment With Reunion & New Album: \u2018It\u2019s Now Or\u00a0Never\u2019",
-      "link": "https://www.billboard.com/music/pop/bestie-love-options-viral-interview-1236394764/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 21:18",
-      "summary": "As \"Love Options\" rockets up the charts in Korea and beyond, the once-disbanded K-pop group is making the most of its 2013 song's resurgence."
-    },
-    {
       "title": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
       "link": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
       "source": "Rolling Stone",
@@ -1305,28 +1439,12 @@
       "summary": "Country legend's estate and soda makers reach agreement over a year after lawsuit brought forth by the ELVIS Act"
     },
     {
-      "title": "Forrest Frank Plots 2027 Jesus Generation Stadium Tour: See the\u00a0Dates",
-      "link": "https://www.billboard.com/music/music-news/forrest-frank-2027-tour-dates-1236395854/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 21:02",
-      "summary": "The outing kicks off in June."
-    },
-    {
       "title": "Drake's 'Not Like Us' Lawsuit Judge Challenges Defamation Claim",
       "link": "https://www.xxlmag.com/drake-not-like-us-defamation-lawsuit-pushback/",
       "source": "XXL Mag",
       "category": "hiphop",
       "published": "2026-12-04 20:57",
       "summary": "Alexander Sikov/iStock/Getty Images Plus/Cole Burston/Getty Images"
-    },
-    {
-      "title": "2027 Critics Choice Awards: \u2018The Odyssey\u2019 Sets New Record With 19 Nods: Full Nominations\u00a0List",
-      "link": "https://www.billboard.com/lists/2027-critics-choice-awards-full-nomination-list-the-odyssey/",
-      "source": "Billboard",
-      "category": "general",
-      "published": "2026-12-04 20:52",
-      "summary": "Ludwig G\u00f6ransson, Ra\u00fcl Refree and Lukas Frank are each nominated for both best score and best song."
     },
     {
       "title": "Carly Rae Jepsen Finally Played Her GTA 6 \u201cRun Away With Me\u201d Scene: Watch",
@@ -1495,95 +1613,7 @@
       "category": "rock",
       "published": "2026-12-04 17:13",
       "summary": "Ethan Miller, Getty Images, Kevin Winter, Getty Images, George De Sota, Getty Images"
-    },
-    {
-      "title": "Drake\u2019s Bid to Revive \u2018Not Like Us\u2019 Defamation Suit Faces Tough Questions From Appeals Judge",
-      "link": "https://www.rollingstone.com/music/music-news/drake-kendrick-lamar-umg-not-like-us-defamation-appeal-1235670106/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-12-04 17:11",
-      "summary": "\u201cIt would be crazy to just look at this song alone and not look at what preceded it,\" an appellate judge said during oral arguments on Friday"
-    },
-    {
-      "title": "Major Holiday AirPods Deals Are Live on Amazon",
-      "link": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-12-04 17:09",
-      "summary": "AirPods Pro 3, AirPods 5, and AirPods Max 2 are all heavily discounted.\nMajor Holiday AirPods Deals Are Live on Amazon\nEddie Fu"
-    },
-    {
-      "title": "\u2018What a Long Time Coming\u2019: Lennon Stella Reveals 2027 Headlining Tour Dates",
-      "link": "https://www.rollingstone.com/music/music-news/lennon-stella-2027-tour-dates-1235670030/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-12-04 17:08",
-      "summary": "The singer-songwriter released her new album, Sleeping Lion, in October"
-    },
-    {
-      "title": "Madonna reveals which of her other albums she\u2019d make a sequel to after \u2018Confessions II\u2019",
-      "link": "https://www.nme.com/news/music/madonna-reveals-which-other-album-sequel-after-confessions-ii-3977814",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-12-04 16:41",
-      "summary": "\n\u201cI couldn\u2019t understand why people didn\u2019t get it, but then they did\u201d\nThe post Madonna reveals which of her other albums she&#8217;d make a sequel to after &#8216;Confessions II&#8217; appeared first o..."
-    },
-    {
-      "title": "The Distillers Unveil First Album in 24 Years",
-      "link": "https://pitchfork.com/story/the-distillers-unveil-first-album-in-24-years/",
-      "source": "Pitchfork",
-      "category": "general",
-      "published": "2026-12-04 16:37",
-      "summary": "Joining 2026\u2019s roster of unexpected comebacks, Brody Dalle\u2019s punk band will release Prey on February 12"
-    },
-    {
-      "title": "Wargasm announce new album \u2018Right To Remain Violent\u2019 with gnarly single \u2018Violence\u2019 and 2027 UK tour",
-      "link": "https://www.nme.com/news/music/wargasm-announce-second-album-release-new-single-uk-tour-buy-tickets-3977807",
-      "source": "NME",
-      "category": "general",
-      "published": "2026-12-04 16:36",
-      "summary": "\n\"We're here to share catharsis through a sonic assault\"\nThe post Wargasm announce new album &#8216;Right To Remain Violent&#8217; with gnarly single \u2018Violence&#8217; and 2027 UK tour appeared first o..."
-    },
-    {
-      "title": "Soulja Boy Performs at Halftime of Rams Regular-Season Home Game",
-      "link": "https://www.xxlmag.com/soulja-boy-performs-halftime-show-rams/",
-      "source": "XXL Mag",
-      "category": "hiphop",
-      "published": "2026-12-04 16:28",
-      "summary": "Harry How/Getty Images"
-    },
-    {
-      "title": "The Distillers return with Prey, their first album since 2003",
-      "link": "https://www.altpress.com/the-distillers-black-daffodils-listen/",
-      "source": "Alternative Press",
-      "category": "rock",
-      "published": "2026-12-04 16:23",
-      "summary": "Lead single \u201cBlack Daffodil\u201d explores the darker sides of human experience."
-    },
-    {
-      "title": "How Bootsy Collins Reimagined \u2018I\u2019d Rather Be With You\u2019 With Dionne Warwick, Saweetie",
-      "link": "https://www.rollingstone.com/music/music-news/bootsy-collins-rather-be-with-you-dionne-warwick-saweetie-1235669552/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-12-04 16:18",
-      "summary": "\u201cThe hardest part was convincing artists that we were not going to be competing with the original,\u201d bassist says"
-    },
-    {
-      "title": "Forrest Frank Announces \u201cThe Jesus Generation World Tour 2027\u201d",
-      "link": "https://consequence.net/2026/12/forrest-frank-the-jesus-generation-world-tour-2027/",
-      "source": "Consequence",
-      "category": "general",
-      "published": "2026-12-04 16:01",
-      "summary": "The massive stadium tour kicks off in June with Phil Wickham, Chris Tomlin, Crowder, TobyMac, and more joining along the way.\nForrest Frank Announces &#8220;The Jesus Generation World Tour 2027&#8221;..."
-    },
-    {
-      "title": "The Roots, Jon Batiste, Juanes, More to Headline Montreux Jazz Festival Miami 2027",
-      "link": "https://www.rollingstone.com/music/music-news/montreux-jazz-festival-miami-the-roots-jon-batiste-juanes-1235669852/",
-      "source": "Rolling Stone",
-      "category": "general",
-      "published": "2026-12-04 16:00",
-      "summary": "The annual fest will also feature Alfredo Rodr\u00edguez and Friends and an intimate tribute to D\u2019Angelo at the Montreux Jam Session"
     }
   ],
-  "last_updated": "2026-12-04T23:42:25.524936"
+  "last_updated": "2026-12-05T22:59:23.085709"
 }
